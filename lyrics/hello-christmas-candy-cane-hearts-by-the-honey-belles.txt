@@ -34,12 +34,12 @@
 1:55.7	Candy cane hearts, sweet as can be
 1:59.1	You like me and I like you
 2:02.2	And that’s enough for me
-2:07.4	Lead: Did everybody see?
-2:09.1	Group: Yes, they did!
-2:10.8	Lead: Did he really kiss me?
-2:12.5	Group: Yes, he did!
-2:14.3	Lead: I think I’m gonna turn bright red
-2:17	Group: Just wait until we tell your friends!
+2:07.4	Did everybody see?
+2:09.1	(Yes, they did!)
+2:10.8	Did he really kiss me?
+2:12.5	(Yes, he did!)
+2:14.3	I think I’m gonna turn bright red
+2:17	(Just wait until we tell your friends!)
 2:21.7	Candy cane hearts, red and white
 2:25	You held my hand and it felt just right
 2:28.5	Candy cane hearts, two by two
@@ -52,5 +52,5 @@
 2:52.6	Ooh-ooh, candy cane hearts
 2:54.1	You like me and I like you
 2:57.6	Ooh-ooh, candy cane hearts
-3:01.4	Merry Christmas, I love you!
+3:01.2	[gap]
 3:09.4	[End]

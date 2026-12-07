@@ -2200,6 +2200,15 @@
           "artistId": "vincent-cole"
         },
         {
+          "id": "western-fires-cassette-hearts",
+          "title": "Cassette Hearts",
+          "artist": "Western Fires",
+          "album": "",
+          "cover": "",
+          "audio": "https://www.dropbox.com/scl/fi/jiou3u6jcqp83s9xdior4/western-fires-cassette-hearts-mp3.mp3?rlkey=c17jx51485n082lok27kavr7j&raw=1",
+          "artistId": "western-fires"
+        },
+        {
           "id": "cheap-silver-i-m-a-fool",
           "title": "I'm a Fool",
           "artist": "Cheap Silver",
@@ -2243,6 +2252,15 @@
           "cover": "",
           "audio": "https://www.dropbox.com/scl/fi/p3x05a19qagty4o53o3tf/cheap-silver-one-more-slow-dance-WAV-mastered.mp3?rlkey=efijin11cb17e293t7174a2cm&st=viqs8j5x&raw=1",
           "artistId": "cheap-silver"
+        },
+        {
+          "id": "honey-belles-sugar-in-my-coffee",
+          "title": "Sugar in My Coffee",
+          "artist": "Honey Belles",
+          "album": "Singles",
+          "cover": "https://raw.githubusercontent.com/SteveP999/honey-belles/main/images/covers/honey-belles-sugar-in-my-coffee-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/ebgywiapfr0qbik47g58x/honey-belles-sugar-in-my-coffee-MP3-mastered.mp3?rlkey=7yty3h5u2db7ln7jq2cgn8d67&raw=1",
+          "artistId": "honey-belles"
         },
         {
           "id": "quiet-damage-dead-weight",
@@ -2372,7 +2390,7 @@
         },
         {
           "id": "rio-valencia-adi-s-amiga",
-          "title": "Adiós, Amiga",
+          "title": "AdiÃ³s, Amiga",
           "artist": "Rio Valencia",
           "album": "Midnight Line",
           "cover": "https://raw.githubusercontent.com/SteveP999/rio-valencia/main/images/covers/rio-valencia-adi-s-amiga-cover.png",
@@ -2447,7 +2465,7 @@
           "title": "Already Gone",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-already-gone.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-already-gone.png",
           "audio": "https://www.dropbox.com/scl/fi/bo04butj3gsbfcqpo8y3g/Twyla-Tate-Already-Gone-H01A-1920s-Torch-Blues-Daniel-Kincaid-MP3-mastered.mp3?rlkey=iodhm3o6rgqwkccb7m33ly6qr&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2465,7 +2483,7 @@
           "title": "Anywhere But Here",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-—-anywhere-but-here-11.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-â-anywhere-but-here-11.png",
           "audio": "https://www.dropbox.com/scl/fi/xu9cmu1qqg1dntst10twh/Twyla-Tate-Anywhere-But-Here-H02-A-mastered.mp3?rlkey=tifhzd2e01g95qt4c2l2otgru&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2492,7 +2510,7 @@
           "title": "Don't Cost Nothin'",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-antique-gold-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-antique-gold-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/ekwlt8dr0hlbp746qghmr/Twyla-Tate-Don-t-Cost-Nothin-H01-A-mastered.mp3?rlkey=yh8ma43v3xya4gpixf1tbjh8h&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2501,7 +2519,7 @@
           "title": "Don't Need Permission",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-don't-need-permission.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-don't-need-permission.png",
           "audio": "https://www.dropbox.com/scl/fi/1p2jqeog61s1e6l9d48h3/Twyla-Tate-Don-t-Need-Permission-H01-B-mastered.mp3?rlkey=exl0gnabuqakz5ttp0s8i54bg&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2681,7 +2699,7 @@
           "title": "Right Where I Belong",
           "artist": "Twyla Tate",
           "album": "After Hours - The HTR Songbook, Vol. 1",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-right-where-i-belong-1.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-right-where-i-belong-1.png",
           "audio": "https://www.dropbox.com/scl/fi/cggz71tzhqi4cq1gbysx8/Twyla-Tate-Right-Where-I-Belong-H05-A-mastered.mp3?rlkey=vm7o2lsq1sz7xc7rvfwtrz12k&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2789,7 +2807,7 @@
           "title": "Why Do I Care",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla’s-vintage-swing-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twylaâs-vintage-swing-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/sfj1ha113osa3qpyxa76y/Twyla-Tate-Why-Do-I-Care-H02-A-mastered.mp3?rlkey=oj3bcs8wkxp7co7mrz232u6u2&raw=1",
           "artistId": "twyla-tate"
         },
@@ -3168,7 +3186,7 @@
           "artist": "Stephen Parsons",
           "album": "Miles from Yesterday",
           "cover": "https://raw.githubusercontent.com/SteveP999/stephen-parsons/main/images/covers/stephen-parsons-goodbye-road-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/o5qhn478upb39e146tyj0/stephen-parsons-goodbye-road-MP3-mastered.mp3?rlkey=yzeqnvboa7bumdjxgpfw1og8l&raw=1",
+          "audio": "https://www.dropbox.com/scl/fi/ibyrkueudq6j8ea49g9cb/version-2-stephen-parsons-goodbye-road-MP3-mastered.mp3?rlkey=m8yru8tt1zm72xyqbzvhmecjo&st=ykonh86y&raw=1",
           "artistId": "stephen-parsons"
         },
         {
@@ -3215,6 +3233,105 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/cheap-silver/main/images/covers/cheap-silver-bad-luck-bright-lights-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/lo7u2sfp0hhc4basp07lr/cheap-silver-bad-luck-and-bright-lights-MP3-mastered.mp3?rlkey=bdydg6ahz508akcs11yxlzgk1&st=w74pqnfr&raw=1",
           "artistId": "cheap-silver"
+        },
+        {
+          "id": "darrell-clayborn-i-ll-come-home-early",
+          "title": "I'll Come Home Early",
+          "artist": "Darrell Clayborn",
+          "album": "Heartbroke Fool",
+          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-i-ll-come-home-early-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/xeq3mu6pdg1p241rkclwb/darrell-clayborn-ill-come-home-early-MP3-mastered.mp3?rlkey=f9bw58iv0to9hb76wvb6upzw1&st=3uyizh0m&raw=1",
+          "artistId": "darrell-clayborn"
+        },
+        {
+          "id": "darrell-clayborn-how-could-you",
+          "title": "How Could You?",
+          "artist": "Darrell Clayborn",
+          "album": "Heartbroke Fool",
+          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-how-could-you-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/lmehqitsgxomxexzgznxc/darell-clayborn-how-could-you-MP3-mastered.mp3?rlkey=g8el2eyc2m8ky6ymdlqt0f1tp&st=hpk4medw&raw=1",
+          "artistId": "darrell-clayborn"
+        },
+        {
+          "id": "stephen-parsons-finally-at-peace",
+          "title": "Finally at Peace",
+          "artist": "Stephen Parsons",
+          "album": "Miles from Yesterday",
+          "cover": "https://raw.githubusercontent.com/SteveP999/stephen-parsons/main/images/covers/stephen-parsons-finally-at-peace-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/usllebb1ov1mx16fsxm26/stephen-parsons-finally-at-peace-MP3-mastered.mp3?rlkey=t1xkmo6gop0uqm4zp3m121b1r&st=08kjxu9t&raw=1",
+          "artistId": "stephen-parsons"
+        },
+        {
+          "id": "vincent-cole-i-could-get-used-to-here",
+          "title": "I Could Get Used to Here",
+          "artist": "Vincent Cole",
+          "album": "Another Round",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Vincent-Cole/main/images/covers/vincent-cole-i-could-get-used-to-here-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/8kxthdayziyqlksgwwu8e/vincent-cole-i-could-get-used-to-here-MP3-mastered.mp3?rlkey=btodgfrsjs776o3iui7muozsw&raw=1",
+          "artistId": "vincent-cole"
+        },
+        {
+          "id": "brightons-i-let-you-leave",
+          "title": "I Let You Leave",
+          "artist": "Brightons",
+          "album": "The Last Good Summer",
+          "cover": "https://raw.githubusercontent.com/SteveP999/brightons/main/images/covers/brightons-i-let-you-leave-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/mruswnu4hy4rs2rn9u677/the-brightons-i-let-you-leave-MP3-mastered.mp3?rlkey=snlf46m864iqc2o9e3eq5oxbx&st=kg9igtgn&raw=1",
+          "artistId": "brightons"
+        },
+        {
+          "id": "hello-texas-smoke-my-smoke",
+          "title": "Smoke My Smoke",
+          "artist": "Hello Texas",
+          "album": "That Texas Sound",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-smoke-my-smoke-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/f4zgaz4tc76q2j1y8hr3b/hello-texas-smoke-my-smoke-MP3-mastered.mp3?rlkey=6lvbuth3lcrg5hbjldasgpdwh&raw=1",
+          "artistId": "hello-texas"
+        },
+        {
+          "id": "september-skies-no-words-fill-the-page",
+          "title": "No Words Fill the Page",
+          "artist": "September Skies",
+          "album": "One Move at a Time",
+          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-no-words-fill-the-page-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/48kek1hr5pl20woyc41wr/september-skies-no-words-fill-the-page-MP3-mastered.mp3?rlkey=jqgfm1uz8ssgfijzt88xwoaz0&st=uy44n3hu&raw=1",
+          "artistId": "september-skies"
+        },
+        {
+          "id": "faint-fever-don-t-give-up",
+          "title": "Don't Give Up",
+          "artist": "Faint Fever",
+          "album": "What It Cost",
+          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/faint-fever-don-t-give-up-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/hh9g8b3sunmmyo6o1shpq/faint-fever-dont-give-up-MP3-he-Chorus-mastered.mp3?rlkey=17tzucg8zynlj2k384w052huf&st=9528mzir&raw=1",
+          "artistId": "faint-fever"
+        },
+        {
+          "id": "pulse7-final-take",
+          "title": "Final Take",
+          "artist": "PULSE7",
+          "album": "Endless Echo",
+          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-final-take-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/nlef7sm1zki0azie7iw94/pulse7-final-take-MP3-BrokenBeat-Ver3-mastered.mp3?rlkey=tolhc00xtb3ctm1mu4ev4ovla&st=cuy8al56&raw=1",
+          "artistId": "pulse7"
+        },
+        {
+          "id": "steve-scott-black-eyed-angel",
+          "title": "Black-Eyed Angel",
+          "artist": "Steve Scott",
+          "album": "The Roads I've Taken",
+          "cover": "https://raw.githubusercontent.com/SteveP999/steve-scott/main/images/covers/steve-scott-black-eyed-angel-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/kxyyfgq4c3lgbvh0z5xya/steve-scott-black-eyed-angel-V1-Acc-and-Man-MP3-mastered.mp3?rlkey=08qn82pkg0sfn0ra20p3v02ix&raw=1",
+          "artistId": "steve-scott"
+        },
+        {
+          "id": "brightons-sweet-and-easy",
+          "title": "Sweet and Easy",
+          "artist": "Brightons",
+          "album": "The Last Good Summer",
+          "cover": "https://raw.githubusercontent.com/SteveP999/brightons/main/images/covers/brightons-sweet-and-easy-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/d209z9i86p4iz5iu9yv0j/brightons-sweet-and-easy-MP3-mastered.mp3?rlkey=1gx3ewnmzijj3ufb1rhauw3g8&raw=1",
+          "artistId": "brightons"
         }
       ]
     },
@@ -4875,7 +4992,7 @@
           "title": "Already Gone",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-already-gone.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-already-gone.png",
           "audio": "https://www.dropbox.com/scl/fi/bo04butj3gsbfcqpo8y3g/Twyla-Tate-Already-Gone-H01A-1920s-Torch-Blues-Daniel-Kincaid-MP3-mastered.mp3?rlkey=iodhm3o6rgqwkccb7m33ly6qr&raw=1",
           "artistId": "twyla-tate"
         },
@@ -4893,7 +5010,7 @@
           "title": "Anywhere But Here",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-—-anywhere-but-here-11.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-â-anywhere-but-here-11.png",
           "audio": "https://www.dropbox.com/scl/fi/xu9cmu1qqg1dntst10twh/Twyla-Tate-Anywhere-But-Here-H02-A-mastered.mp3?rlkey=tifhzd2e01g95qt4c2l2otgru&raw=1",
           "artistId": "twyla-tate"
         },
@@ -4920,7 +5037,7 @@
           "title": "Don't Cost Nothin'",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-antique-gold-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-antique-gold-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/ekwlt8dr0hlbp746qghmr/Twyla-Tate-Don-t-Cost-Nothin-H01-A-mastered.mp3?rlkey=yh8ma43v3xya4gpixf1tbjh8h&raw=1",
           "artistId": "twyla-tate"
         },
@@ -4929,7 +5046,7 @@
           "title": "Don't Need Permission",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-don't-need-permission.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-don't-need-permission.png",
           "audio": "https://www.dropbox.com/scl/fi/1p2jqeog61s1e6l9d48h3/Twyla-Tate-Don-t-Need-Permission-H01-B-mastered.mp3?rlkey=exl0gnabuqakz5ttp0s8i54bg&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5109,7 +5226,7 @@
           "title": "Right Where I Belong",
           "artist": "Twyla Tate",
           "album": "After Hours - The HTR Songbook, Vol. 1",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-right-where-i-belong-1.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-right-where-i-belong-1.png",
           "audio": "https://www.dropbox.com/scl/fi/cggz71tzhqi4cq1gbysx8/Twyla-Tate-Right-Where-I-Belong-H05-A-mastered.mp3?rlkey=vm7o2lsq1sz7xc7rvfwtrz12k&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5217,7 +5334,7 @@
           "title": "Why Do I Care",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla’s-vintage-swing-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twylaâs-vintage-swing-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/sfj1ha113osa3qpyxa76y/Twyla-Tate-Why-Do-I-Care-H02-A-mastered.mp3?rlkey=oj3bcs8wkxp7co7mrz232u6u2&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5292,6 +5409,15 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/6e07sh44fkk2rpa3wmdud/daniel-kincaid-good-luck-goodbye-MP3.mp3?rlkey=9g6ykvuqvvtho7kz0cets9yae&raw=1",
           "artistId": "daniel-kincaid"
+        },
+        {
+          "id": "vincent-cole-i-could-get-used-to-here",
+          "title": "I Could Get Used to Here",
+          "artist": "Vincent Cole",
+          "album": "Another Round",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Vincent-Cole/main/images/covers/vincent-cole-i-could-get-used-to-here-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/8kxthdayziyqlksgwwu8e/vincent-cole-i-could-get-used-to-here-MP3-mastered.mp3?rlkey=btodgfrsjs776o3iui7muozsw&raw=1",
+          "artistId": "vincent-cole"
         }
       ]
     },
@@ -5495,6 +5621,15 @@
           "cover": "https://raw.githubusercontent.com/stevep999/brightons/main/images/covers/brightons-were-all-in-this-together-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/yoas7vnwozxomc10765lw/brightons-were-all-in-this-together-mp3.mp3?rlkey=92mj20l7z24ybn44vokc8o1mu&raw=1",
           "artistId": "brightons"
+        },
+        {
+          "id": "vincent-cole-i-could-get-used-to-here",
+          "title": "I Could Get Used to Here",
+          "artist": "Vincent Cole",
+          "album": "Another Round",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Vincent-Cole/main/images/covers/vincent-cole-i-could-get-used-to-here-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/8kxthdayziyqlksgwwu8e/vincent-cole-i-could-get-used-to-here-MP3-mastered.mp3?rlkey=btodgfrsjs776o3iui7muozsw&raw=1",
+          "artistId": "vincent-cole"
         }
       ]
     },
@@ -6377,7 +6512,7 @@
         },
         {
           "id": "rio-valencia-adi-s-amiga",
-          "title": "Adiós, Amiga",
+          "title": "AdiÃ³s, Amiga",
           "artist": "Rio Valencia",
           "album": "Midnight Line",
           "cover": "https://raw.githubusercontent.com/SteveP999/rio-valencia/main/images/covers/rio-valencia-adi-s-amiga-cover.png",
@@ -7584,15 +7719,6 @@
           "artistId": "avery-ivey"
         },
         {
-          "id": "quincy-cade-even-my-tears",
-          "title": "Even My Tears",
-          "artist": "Quincy Cade",
-          "album": "After All This Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quincy-cade/main/images/covers/quincy-cade-even-my-tears-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/g3zu9ep2j6dl7prs4c2kx/quincy-cade-even-my-tears-mp3.mp3?rlkey=rvb1t8uk0qw6gip1f6lwoeyk3&raw=1",
-          "artistId": "quincy-cade"
-        },
-        {
           "id": "burn_it_down",
           "title": "Burn It Down",
           "artist": "Avery Ivey",
@@ -7618,33 +7744,6 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Ivey-Wilder/main/images/covers/ivey-wilder-tomorrow-never-comes-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/7bdpevq44m491ygp0gk5i/avery-ivey-tomorrow-never-comes-mp3.mp3?rlkey=2qx7l8yjjnwb2wyiaptkpryau&raw=1",
           "artistId": "ivey-wilder"
-        },
-        {
-          "id": "quincy-cade-i-never-got-your-name",
-          "title": "I Never Got Your Name",
-          "artist": "Quincy Cade",
-          "album": "After All This Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quincy-cade/main/images/covers/quincy-cade-i-never-got-your-name-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/1gjfcg9wgrs766is78urs/quincy-cade-i-never-got-your-name-mp3.mp3?rlkey=fefwasroy4p9qv1viry4gi0ni&raw=1",
-          "artistId": "quincy-cade"
-        },
-        {
-          "id": "quincy-cade-sunday-suit",
-          "title": "Sunday Suit",
-          "artist": "Quincy Cade",
-          "album": "After All This Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quincy-cade/main/images/covers/quincy-cade-sunday-suit-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/iit1b9cwpew7mgt2wje8o/quincy-cade-sunday-suit-mp3.mp3?rlkey=9rgb9oszc6cmos0wjsqq2zumr&raw=1",
-          "artistId": "quincy-cade"
-        },
-        {
-          "id": "sawyer-price-still-my-favorite-song",
-          "title": "Still My Favorite Song",
-          "artist": "Sawyer Price",
-          "album": "Unrushed",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Sawyer-Price/main/images/covers/sawyer-price-still-my-favorite-song-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/qg86vamj1aeogqmqt5jve/sawyer-price-still-my-favorite-song-mp3.mp3?rlkey=fbg8qdzq23x3vmqqomc3hdgww&raw=1",
-          "artistId": "sawyer-price"
         },
         {
           "id": "vanta-if-i-know-me",
@@ -7674,69 +7773,6 @@
           "artistId": "elliott-kessler"
         },
         {
-          "id": "stephen-parsons-trust-your-heart",
-          "title": "Trust Your Heart",
-          "artist": "Stephen Parsons",
-          "album": "Miles from Yesterday",
-          "cover": "https://raw.githubusercontent.com/SteveP999/stephen-parsons/main/images/covers/stephen-parsons-trust-your-heart-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/8fy0yp9c22rykx23a0p9y/stephen-parsons-trust-your-heart-mp3.mp3?rlkey=9ijcdz8twklzjzdmz2yrqtqhd&raw=1",
-          "artistId": "stephen-parsons"
-        },
-        {
-          "id": "sawyer-price-whats-left-of-me",
-          "title": "What's Left Of Me",
-          "artist": "Sawyer Price",
-          "album": "Unrushed",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Sawyer-Price/main/images/covers/sawyer-price-whats-left-of-me-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/v5v10vobdgnk57rnni7ta/sawyer-price-whats-left-of-me-MP3.mp3?rlkey=ozaaqg4er1ekt2ctbf0v6id9a&raw=1",
-          "artistId": "sawyer-price"
-        },
-        {
-          "id": "quincy-cade-good-night-good-luck-goodbye",
-          "title": "Good Night, Good Luck, Goodbye",
-          "artist": "Quincy Cade",
-          "album": "After All This Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quincy-cade/main/images/covers/quincy-cade-good-night-good-luck-goodbye-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/zj1808ys73uifebcmv0ov/quincy-cade-good-night-good-luck-goodbye-MP3.mp3?rlkey=jddkyqry27zzyaxky7gqnfgr6&raw=1",
-          "artistId": "quincy-cade"
-        },
-        {
-          "id": "quiet-damage-10-years",
-          "title": "10 Years",
-          "artist": "Quiet Damage",
-          "album": "It Doesn't Break All At Once",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quiet-damage/main/images/covers/quiet-damage-10-years-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/f68k9n4oga8rj6h0lp429/quiet-damage-10-years-MP3-mastered.mp3?rlkey=scfba1avvjcm1v1362bqqmdp7&raw=1",
-          "artistId": "quiet-damage"
-        },
-        {
-          "id": "quiet-damage-9-to-5",
-          "title": "9 to 5",
-          "artist": "Quiet Damage",
-          "album": "It Doesn't Break All At Once",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quiet-damage/main/images/covers/quiet-damage-9-to-5-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/as48qeytj1a2yp0kmnup6/quiet-damage-9-to-5-MP3-mastered.mp3?rlkey=59pyz4vumxbhema5jb147zrpf&raw=1",
-          "artistId": "quiet-damage"
-        },
-        {
-          "id": "quiet-damage-anxiety",
-          "title": "anxiety",
-          "artist": "Quiet Damage",
-          "album": "It Doesn't Break All At Once",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quiet-damage/main/images/covers/quiet-damage-anxiety-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/koy660rgfv536qhuq8fxe/quiet-damage-anxiety-mp3.mp3?rlkey=3awn8ayjm0uwffl2rocpjy4ie&st=j2pua36r&raw=1",
-          "artistId": "quiet-damage"
-        },
-        {
-          "id": "quiet-damage-dead-weight",
-          "title": "Dead Weight",
-          "artist": "Quiet Damage",
-          "album": "It Doesn't Break All At Once",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quiet-damage/main/images/covers/quiet-damage-dead-weight-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/gs48dgd5a7vlw4v9tn49m/quiet-damage-dead-weight-MP3-mastered.mp3?rlkey=q9s630px3b3inyde6p2t6b45e&raw=1",
-          "artistId": "quiet-damage"
-        },
-        {
           "id": "quiet-damage-nothing-personal",
           "title": "Nothing Personal",
           "artist": "Quiet Damage",
@@ -7764,60 +7800,6 @@
           "artistId": "parsons-cross"
         },
         {
-          "id": "september-skies-birthday-blues-no-more",
-          "title": "Birthday Blues No More",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-birthday-blues-no-more-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/pg2u8hml3d559djprxomt/september-skies-birthday-blues-no-more-MP3-mastered.mp3?rlkey=qn544z5sfaknzsjkolivvqguc&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-blending-hearts",
-          "title": "Blending Hearts",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-blending-hearts-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/bt565mdpdqe1xga9qlxve/september-skies-blending-hearts-MP3-mastered.mp3?rlkey=odt4jwu7uu9fujci3q4x8l7x1&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-fly-little-bird",
-          "title": "Fly Little Bird",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-fly-little-bird-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/s91hsepg53c536mis9j2s/september-skies-fly-little-bird-mp3.mp3?rlkey=q78gyl7vl200xuvw1hbf8wx7i&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-happy-days",
-          "title": "Happy Days",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-happy-days-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/e320bo6kzbxqhvs2r8yum/september-skies-happy-days-MP3-mastered.mp3?rlkey=bg0w84dlwi771es2fqa3u0mao&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-minutes-at-a-time",
-          "title": "Minutes at a Time",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-minutes-at-a-time-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/s0815wt1wrehoxaiofaj9/Minutes-at-a-Time-by-September-Skies.mp3?rlkey=jbxkqi2hy65tjugnlnrqpegu6&st=afvbhbjm&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-love-is-the-way",
-          "title": "Love Is the Way",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-love-is-the-way-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/qesdxj1nlwiqu8at5xivy/september-skies-love-is-the-way-MP3.mp3?rlkey=xuxawj71t3g4pskwk1paa25iy&st=oy03nk8l&raw=1",
-          "artistId": "september-skies"
-        },
-        {
           "id": "bailey-wade-well-enough",
           "title": "Well Enough",
           "artist": "Bailey Wade",
@@ -7836,33 +7818,6 @@
           "artistId": "bailey-wade"
         },
         {
-          "id": "rio-valencia-peligrosa",
-          "title": "Peligrosa",
-          "artist": "Rio Valencia",
-          "album": "Midnight Line",
-          "cover": "https://raw.githubusercontent.com/SteveP999/rio-valencia/main/images/covers/rio-valencia-peligrosa-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/xj19n9xckzd6hxnwtsyei/rio-valencia-peligrosa-MP3-mastered.mp3?rlkey=n3qy5b0d0rob61lm1h7rf2fqq&raw=1",
-          "artistId": "rio-valencia"
-        },
-        {
-          "id": "no_te_vas",
-          "title": "No Te Vas",
-          "artist": "Rio Valencia",
-          "album": "Midnight Line",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Rio-Valencia/main/images/covers/rio-valencia-no-te-vas-you-dont-leave-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/1etgax05sxjqo2m55h78v/No-Te-Vas-You-Don-t-Leave-Mastered-MP3.mp3?rlkey=0e3ue4n3vhpl9uppv3nzh8v33&raw=1",
-          "artistId": "rio-valencia"
-        },
-        {
-          "id": "rio-valencia-adi-s-amiga",
-          "title": "Adiós, Amiga",
-          "artist": "Rio Valencia",
-          "album": "Midnight Line",
-          "cover": "https://raw.githubusercontent.com/SteveP999/rio-valencia/main/images/covers/rio-valencia-adi-s-amiga-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/1hk6lexc2pasa5id1vn6i/rio-valencia-adios-amiga-MP3-mastered.mp3?rlkey=ceu1e4v8qcz4negur2wxsf95v&raw=1",
-          "artistId": "rio-valencia"
-        },
-        {
           "id": "daniel-kincaid-never-say-forever-acoustic",
           "title": "Never Say Forever (Acoustic)",
           "artist": "Daniel Kincaid",
@@ -7870,78 +7825,6 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/1liztvoz3afta1e2hyv39/daniel-kincaid-never-say-forever-acoustic-MP3-mastered.mp3?rlkey=z3fb98az2rwlu03kn8ajojmfa&raw=1",
           "artistId": "daniel-kincaid"
-        },
-        {
-          "id": "rio-valencia-mi-camino",
-          "title": "Mi Camino",
-          "artist": "Rio Valencia",
-          "album": "Midnight Line",
-          "cover": "https://raw.githubusercontent.com/SteveP999/rio-valencia/main/images/covers/rio-valencia-mi-camino-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/i2taq1u3n4h6vpyncuu5p/rio-valencia-mi-camino-MP3-mastered.mp3?rlkey=tzk6gr75m6krp6ponerxkal71&raw=1",
-          "artistId": "rio-valencia"
-        },
-        {
-          "id": "hill-country-line-always-the-almost",
-          "title": "Always the Almost",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-always-the-almost-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/2q1ev72v3971vno0rlms7/always-the-almost-hill-country-line-WAV-V2-mastered.wav?rlkey=75dam97fd992rqqd59mhgl0s5&raw=1",
-          "artistId": "hill-country-line"
-        },
-        {
-          "id": "hill-country-line-back-to-chapter-one",
-          "title": "Back to Chapter One",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-back-to-chapter-one-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/41c3ybp2o778k07300l06/back-to-chapter-one-hill-country-line-MP3-mastered.mp3?rlkey=i4pkfdtkgmglvlo8t6qht9z1e&raw=1",
-          "artistId": "hill-country-line"
-        },
-        {
-          "id": "hill-country-line-burning-bridges",
-          "title": "Burning Bridges",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-burning-bridges-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/zqwhps8lwuiv730rraeaf/hill-country-line-burning-bridges-MP3-mastered.mp3?rlkey=oh6tc60f37p7wv2ci3oi8yjyq&raw=1",
-          "artistId": "hill-country-line"
-        },
-        {
-          "id": "hill-country-line-i-can-t-take-it-back",
-          "title": "I Can't Take It Back",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-i-can-t-take-it-back-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/iecbh2p7cdrvllxplyiim/hill-country-line-i-cant-take-it-back-MP3-mastered.mp3?rlkey=eeigb917abjk6qm0ai9ihlozp&st=xzqzi7et&raw=1",
-          "artistId": "hill-country-line"
-        },
-        {
-          "id": "hill-country-line-never-say-forever",
-          "title": "Never Say Forever",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/never-say-forever-hill-country-line-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/k1h9vofmy7s49662k3mtw/never-say-forever-hill-country-line-MP3-mastered.mp3?rlkey=o120lchfitqwiupwqza4ewvhv&raw=1",
-          "artistId": "hill-country-line"
-        },
-        {
-          "id": "hill-country-line-i-was-a-song",
-          "title": "I Was a Song",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-i-was-a-song-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/camjyyfss3du5u238u19l/i-was-a-song-hill-country-line-MP3-masterd.mp3?rlkey=6q9ysj98dfeefhi5cf8fv10nq&raw=1",
-          "artistId": "hill-country-line"
-        },
-        {
-          "id": "hill-country-line-somewhere-in-the-middle",
-          "title": "Somewhere In the Middle",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-somewhere-in-the-middle-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/132js6by3ws15kq6c0b1o/somehwere-in-the-middle-hill-country-line-MP3-mastered.mp3?rlkey=iixsa4hrvw2jni25t8218yvzj&raw=1",
-          "artistId": "hill-country-line"
         },
         {
           "id": "cheap-silver-i-m-a-fool",
@@ -7989,15 +7872,6 @@
           "artistId": "the-long-weekend"
         },
         {
-          "id": "the-long-weekend-a-little-more-of-you",
-          "title": "A Little More of You",
-          "artist": "The Long Weekend",
-          "album": "No Particular Hurry",
-          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-a-little-more-of-you-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/n7an5dab3r1r7yg707td0/long-weekend-a-little-more-of-you-MP3.mp3?rlkey=lpxntbk52sbbxj7l2iuq8sw56&raw=1",
-          "artistId": "the-long-weekend"
-        },
-        {
           "id": "vincent-cole-buy-the-moon-another-round",
           "title": "Buy the Moon Another Round",
           "artist": "Vincent Cole",
@@ -8014,15 +7888,6 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-what-d-i-do-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/94bvbl6z6wlm4nbuhj8e4/darrell-clayborn-whatd-i-do-WAV-mastered.mp3?rlkey=rewk4w7hw6xdw8qnls7rbuvnk&raw=1",
           "artistId": "darrell-clayborn"
-        },
-        {
-          "id": "hill-country-line-a-little-more-every-day",
-          "title": "A Little More Every Day",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-a-little-more-every-day-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/xn0lh61mqukme0ve9yxyb/hill-country-line-a-little-more-every-day-MP3-mastered.mp3?rlkey=lfbweojj1mqssbuk94vqtctp0&raw=1",
-          "artistId": "hill-country-line"
         },
         {
           "id": "hill-country-line-i-ll-see-you-there",
@@ -8050,6 +7915,114 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/lori-hayes/main/images/covers/lori-hayes-walk-away-clean-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/xw51xywduz1ycbc5fkquo/lori-hayes-walk-away-clean-mp3.mp3?rlkey=6plsxqk8yejowny6l58e6vlmb&st=5wj7ar45&raw=1",
           "artistId": "lori-hayes"
+        },
+        {
+          "id": "avery-ivey-i-freeze",
+          "title": "I Freeze",
+          "artist": "Avery Ivey",
+          "album": "Out of Focus",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-i-freeze-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/xu1c19dro1nbr7jd4yb0f/avery-ivey-i-freeze-MP3-mastered.mp3?rlkey=2t36vpwoowvr86q6l3e48pbk0&raw=1",
+          "artistId": "avery-ivey"
+        },
+        {
+          "id": "darrell-clayborn-dead-man-walking",
+          "title": "Dead Man Walking",
+          "artist": "Darrell Clayborn",
+          "album": "Heartbroke Fool",
+          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-dead-man-walking-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/j5wh0m3aev7m3s4v6ljsm/darrell-clayborn-dead-man-walking-MP3-mastered.mp3?rlkey=6uz8u1eh5fa8u7cfnojn22ozk&st=tzfqem15&raw=1",
+          "artistId": "darrell-clayborn"
+        },
+        {
+          "id": "darrell-clayborn-how-could-you",
+          "title": "How Could You?",
+          "artist": "Darrell Clayborn",
+          "album": "Heartbroke Fool",
+          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-how-could-you-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/lmehqitsgxomxexzgznxc/darell-clayborn-how-could-you-MP3-mastered.mp3?rlkey=g8el2eyc2m8ky6ymdlqt0f1tp&st=hpk4medw&raw=1",
+          "artistId": "darrell-clayborn"
+        },
+        {
+          "id": "darrell-clayborn-i-ll-come-home-early",
+          "title": "I'll Come Home Early",
+          "artist": "Darrell Clayborn",
+          "album": "Heartbroke Fool",
+          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-i-ll-come-home-early-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/xeq3mu6pdg1p241rkclwb/darrell-clayborn-ill-come-home-early-MP3-mastered.mp3?rlkey=f9bw58iv0to9hb76wvb6upzw1&st=3uyizh0m&raw=1",
+          "artistId": "darrell-clayborn"
+        },
+        {
+          "id": "elliott-kessler-dead-man-walking",
+          "title": "Dead Man Walking",
+          "artist": "Elliott Kessler",
+          "album": "What I Do From Here",
+          "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-dead-man-walking-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/2inmf1whm9ud4jmfzweaa/elliott-kessler-dead-man-walking-MP3-mastered.mp3?rlkey=xduvkbbd0rbsod7p5hhoa269o&st=96eisloa&raw=1",
+          "artistId": "elliott-kessler"
+        },
+        {
+          "id": "faint-fever-don-t-give-up",
+          "title": "Don't Give Up",
+          "artist": "Faint Fever",
+          "album": "What It Cost",
+          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/faint-fever-don-t-give-up-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/hh9g8b3sunmmyo6o1shpq/faint-fever-dont-give-up-MP3-he-Chorus-mastered.mp3?rlkey=17tzucg8zynlj2k384w052huf&st=9528mzir&raw=1",
+          "artistId": "faint-fever"
+        },
+        {
+          "id": "hello-texas-i-ll-see-you-there",
+          "title": "I'll See You There",
+          "artist": "Hello Texas",
+          "album": "That Texas Sound",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-i-ll-see-you-there-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/9ilpmdt0sxb2gm5gpllf4/hello-texas-ill-see-you-there-MP3-mastered.mp3?rlkey=qc6nrmacgok9fxx3men9ughlz&st=fig79uw7&raw=1",
+          "artistId": "hello-texas"
+        },
+        {
+          "id": "hello-texas-that-s-just-the-way-i-am",
+          "title": "That's Just The Way I Am",
+          "artist": "Hello Texas",
+          "album": "Messin' Round",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-that-s-just-the-way-i-am-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/joqpakk12crzkhb1eor48/hello-texas-thats-just-the-way-i-am-MP3-mastered.mp3?rlkey=3xcd82rc8elgc0wco1s3nkako&st=i87aiyt1&raw=1",
+          "artistId": "hello-texas"
+        },
+        {
+          "id": "pulse7-final-take",
+          "title": "Final Take",
+          "artist": "PULSE7",
+          "album": "Endless Echo",
+          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-final-take-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/nlef7sm1zki0azie7iw94/pulse7-final-take-MP3-BrokenBeat-Ver3-mastered.mp3?rlkey=tolhc00xtb3ctm1mu4ev4ovla&st=cuy8al56&raw=1",
+          "artistId": "pulse7"
+        },
+        {
+          "id": "steve-scott-black-eyed-angel",
+          "title": "Black-Eyed Angel",
+          "artist": "Steve Scott",
+          "album": "The Roads I've Taken",
+          "cover": "https://raw.githubusercontent.com/SteveP999/steve-scott/main/images/covers/steve-scott-black-eyed-angel-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/kxyyfgq4c3lgbvh0z5xya/steve-scott-black-eyed-angel-V1-Acc-and-Man-MP3-mastered.mp3?rlkey=08qn82pkg0sfn0ra20p3v02ix&raw=1",
+          "artistId": "steve-scott"
+        },
+        {
+          "id": "vincent-cole-i-could-get-used-to-here",
+          "title": "I Could Get Used to Here",
+          "artist": "Vincent Cole",
+          "album": "Another Round",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Vincent-Cole/main/images/covers/vincent-cole-i-could-get-used-to-here-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/8kxthdayziyqlksgwwu8e/vincent-cole-i-could-get-used-to-here-MP3-mastered.mp3?rlkey=btodgfrsjs776o3iui7muozsw&raw=1",
+          "artistId": "vincent-cole"
+        },
+        {
+          "id": "western-fires-cassette-hearts",
+          "title": "Cassette Hearts",
+          "artist": "Western Fires",
+          "album": "",
+          "cover": "",
+          "audio": "https://www.dropbox.com/scl/fi/jiou3u6jcqp83s9xdior4/western-fires-cassette-hearts-mp3.mp3?rlkey=c17jx51485n082lok27kavr7j&raw=1",
+          "artistId": "western-fires"
         }
       ]
     },
@@ -8647,6 +8620,141 @@
           "album": "The Promise",
           "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-wise-mans-path-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/i4jrfnipqwwmg68i5e2hx/05-lucas-harlow-wise-mans-path-proverbs-MP3.mp3?rlkey=v8gg3k7ix8jlabgfzn8vc63jq&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-if-tonight-would-never-end",
+          "title": "If Tonight Would Never End",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-if-tonight-would-never-end-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/y2uvlmhqwce1g29hl8f36/If-Tonight-Would-Never-End-Vincent-Cole-mastered.mp3?rlkey=7ufyn1f3mo9uz07q3h1hw2kvs&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-just-one-more-dance",
+          "title": "Just One More Dance",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-just-one-more-dance-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/e96bp8y4hqwe2da6dxqa4/Just-One-More-Dance-Vincent-Cole-Instrumental-mastered.mp3?rlkey=7lbseh8uwhmze13v4v55kq7xu&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-just-watch-me-walk-away",
+          "title": "Just Watch Me Walk Away",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-just-watch-me-walk-away-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/o85p5mnhx6x9g4s5t84r7/Just-Watch-Me-Walk-Away-Vincent-Cole-Instrumental-mastered.mp3?rlkey=halsbiuvaqoxwvl1kn0akgjzx&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-last-call-for-beautiful",
+          "title": "Last Call for Beautiful",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-last-call-for-beautiful-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/haqcdbguym9i2zku38rbs/Last-Call-For-Beautiful-Vincent-Cole-Instrumental-mastered.mp3?rlkey=rqwqpx6cf68ugmb3630w60kll&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-let-the-good-times-find-us",
+          "title": "Let The Good Times Find Us",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-let-the-good-times-find-us-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/qy0ob139mrokfck3xl7dc/Let-The-Good-Times-Find-Us-Instrumental-mastered.mp3?rlkey=ghrw432j5fas6izy7qezx75s7&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-let-them-talk",
+          "title": "Let Them Talk",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-let-them-talk-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/qcy4nzyint52t0rwmqpo9/Let-Them-Talk-Vincent-Cole-Instrumental-mastered.mp3?rlkey=7ntpsbc8m05btprf9xt4vfsw7&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-make-it-look-easy",
+          "title": "Make It Look Easy",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-make-it-look-easy-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/5nffy6t3prf3hz4vft4l0/Make-it-Look-Easy-Vincent-Cole-Instrumental-mastered.mp3?rlkey=s39xic90mfr65xia1klyz319x&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-right-where-i-belong",
+          "title": "Right Where I Belong",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-right-where-i-belong-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/4qgj4kym7x2nn08241egu/Right-Where-I-Belong-Vincent-Cole-Instrumental-mastered.mp3?rlkey=n7t0yh8vrpbb5ir03y12ile24&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-slow-on-my-lips",
+          "title": "Slow On My Lips",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-slow-on-my-lips-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/6fbuqeblasqdcnpvzds29/Slow-on-My-Lips-Vincent-Cole-Instrumenal-mastered.mp3?rlkey=t25qy09socmeygof9zha7w6fe&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-the-last-song",
+          "title": "The Last Song",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-the-last-song-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/cbw95uxwyfqo42cbh29lv/The-Last-Song-Vincent-Cole-Instrumental-mastered.mp3?rlkey=f9x67f5c8ou2lgve6dyzrcj6n&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-too-late-to-behave",
+          "title": "Too Late to Behave",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-too-late-to-behave-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/0sq6bx8v7mfhtkoqc5hrm/Too-Late-to-Behave-Vincent-Cole-Instrumental-mastered.mp3?rlkey=zc6656b0e61684iedf2nniqvx&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-trouble-in-a-black-dress",
+          "title": "Trouble in a Black Dress",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-trouble-in-a-black-dress-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/5mzoa4egzoca8gwlyijig/Trouble-in-a-Black-Dress-Vincent-Cole-Instrumental-mastered.mp3?rlkey=18r049t341oueuzckua7nes3z&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-what-we-don-t-say",
+          "title": "What We Don't Say",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-what-we-don-t-say-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/qqb0fdbo8e8r0qy5453jl/What-We-Don-t-Say-Vincent-Cole-Instrumental-mastered.mp3?rlkey=5ress1ugzxm857ecu0b07ayoh&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-good-luck-goodbye",
+          "title": "Good Luck, Goodbye",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-good-luck-goodbye-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/3xk1zsckcdyazpbx1yp8j/lucas-harlow-Goodbye-MP3-mastered.mp3?rlkey=fjis48m7l46g3jv0kbbh556v9&raw=1",
+          "artistId": "lucas-harlow"
+        },
+        {
+          "id": "lucas-harlow-buy-the-moon-another-round",
+          "title": "Buy the Moon Another Round",
+          "artist": "Lucas Harlow",
+          "album": "Last Call - The Songs of Vincent Cole",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Lucas-Harlow/main/images/covers/lucas-harlow-buy-the-moon-another-round-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/elaj4gjgd8e33qgear1y4/lucas-harlow-Buy-The-Moon-Another-Round-MP3-mastered.mp3?rlkey=g55tkp4z67k6f6t7cxpjemhs8&raw=1",
           "artistId": "lucas-harlow"
         }
       ]
