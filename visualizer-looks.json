@@ -1,0 +1,41 @@
+{
+ "artists": {
+  "hello-christmas": {
+   "vzAccent": "#ff4b4b",
+   "vzAccent2": "#1f9d55",
+   "vzBg": "#06100b",
+   "vzPanel": "glass",
+   "vzArt": "square",
+   "vzSpec": "bars",
+   "vzBarPal": [
+    "#ff3b3b",
+    "#ffd86b",
+    "#2fc46b",
+    "#ffffff"
+   ],
+   "vzBars": 56,
+   "vzBounce": 60,
+   "vzCaps": true,
+   "vzBack": "bokeh",
+   "vzBackAmt": 70,
+   "vzPart": "snow",
+   "vzPartPal": [
+    "#ffffff",
+    "#cfe8ff"
+   ],
+   "vzDots": 90,
+   "vzPartSize": 100,
+   "vzPartSpeed": 100,
+   "vzPartFront": true,
+   "vzGlow": 8,
+   "vzRadius": 22,
+   "vzFloor": 50,
+   "vzSlot": "brand",
+   "vzProg": true,
+   "font": "Bebas Neue",
+   "text": "#ffffff",
+   "upper": true
+  }
+ },
+ "albums": {}
+}
