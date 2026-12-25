@@ -4740,15 +4740,6 @@
           "artistId": "ivey-wilder"
         },
         {
-          "id": "lookin_okay_country",
-          "title": "Lookin' Okay",
-          "artist": "Avery Ivey",
-          "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-lookin-okay-cover-country.png",
-          "audio": "https://www.dropbox.com/scl/fi/frtp29pivlcuyje8qjbyc/Lookin-OK-Soft-Place-to-Fall-Version-Mastered-MP3.mp3?rlkey=9m0ajdo031flid3qc217bj9s4&raw=1",
-          "artistId": "avery-ivey"
-        },
-        {
           "id": "ivey-wilder-the-long-way-down",
           "title": "The Long Way Down",
           "artist": "Ivey Wilder",
@@ -4900,6 +4891,15 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-promises-i-broke-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/ilkswy3umjlipuejxbtgo/elliott-kessler-promises-I-broke.mp3?rlkey=ogsp0f9ufpdpqi592v3j6ej4d&st=he27d22e&raw=1",
           "artistId": "elliott-kessler"
+        },
+        {
+          "id": "avery-ivey-me-and-the-moon",
+          "title": "Me and the Moon",
+          "artist": "Avery Ivey",
+          "album": "Out of Focus",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/midnight-terrace-reverie-(1).png",
+          "audio": "https://www.dropbox.com/scl/fi/fcfoz1cxjjv5s6458q8e9/NEW-Avery-Ivey-Me-and-the-Moon-Midnight-Guitar-Revised-Humanized-Master.mp3?rlkey=3oyqy9nrlq9mj7qsm3130meig&st=pw63fyhc&raw=1",
+          "artistId": "avery-ivey"
         }
       ]
     },
@@ -5930,16 +5930,6 @@
           "introClips": []
         },
         {
-          "id": "quincy-cade-even-my-tears",
-          "title": "Even My Tears",
-          "artist": "Quincy Cade",
-          "album": "After All This Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quincy-cade/main/images/covers/quincy-cade-even-my-tears-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/g3zu9ep2j6dl7prs4c2kx/quincy-cade-even-my-tears-mp3.mp3?rlkey=rvb1t8uk0qw6gip1f6lwoeyk3&raw=1",
-          "artistId": "quincy-cade",
-          "introClips": []
-        },
-        {
           "id": "quincy-cade-still-falling-for-you",
           "title": "Still Falling For You",
           "artist": "Quincy Cade",
@@ -6010,16 +6000,6 @@
           "introClips": []
         },
         {
-          "id": "silence_dont_scare_me",
-          "title": "Silence Don't Scare Me Anymore",
-          "artist": "Hello Texas",
-          "album": "That Texas Sound",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-silence-don't-scare-me-anymore-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/9wl11kdagwdsp5h8s0sy6/hello-texas-silence-dont-scare-me-anymore-mp3.mp3?rlkey=zwha59nz115icszj90blqf0xp&raw=1",
-          "artistId": "hello-texas",
-          "introClips": []
-        },
-        {
           "id": "fade_out",
           "title": "Fade Out",
           "artist": "Hello Texas",
@@ -6050,16 +6030,6 @@
           "introClips": []
         },
         {
-          "id": "just_this_once",
-          "title": "Just This Once",
-          "artist": "Daniel Kincaid",
-          "album": "All of It",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-just-this-once-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/09yzuxqv8j4l06ol48glv/Daniel-Kincaid-Just-This-Once-Studio-Humanized-Master.mp3?rlkey=3yln6fhn3gpbnm0no874y7goi&raw=1",
-          "artistId": "daniel-kincaid",
-          "introClips": []
-        },
-        {
           "id": "running_out_of_reasons",
           "title": "Running Out of Reasons",
           "artist": "Daniel Kincaid",
@@ -6077,26 +6047,6 @@
           "cover": "https://raw.githubusercontent.com/stevep999/brightons/main/images/covers/brightons-yesterdays-girl-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/q5y6ly4jo82f5f0a6wmpx/brightons-yesterdays-girl-mp3.mp3?rlkey=4zf0wqtnhfxass2xr1mcrjlnx&raw=1",
           "artistId": "brightons",
-          "introClips": []
-        },
-        {
-          "id": "brightons-nicole-in-the-rain",
-          "title": "Nicole in the Rain",
-          "artist": "Brightons",
-          "album": "The Last Good Summer",
-          "cover": "https://raw.githubusercontent.com/stevep999/brightons/main/images/covers/brightons-nicole-in-the-rain-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/t9suftfr0k83z2punwruh/brightons-nicole-in-the-rain-mp3-v1.mp3?rlkey=zb7lv17xgx1a4t3nf0d03aic3&raw=1",
-          "artistId": "brightons",
-          "introClips": []
-        },
-        {
-          "id": "bailey-wade-half-drunk-and-honest",
-          "title": "Half Drunk & Honest",
-          "artist": "Bailey Wade",
-          "album": "Queen of Broken Hearts",
-          "cover": "https://raw.githubusercontent.com/SteveP999/bailey-wade/main/images/covers/bailey-wade-half-drunk-and-honest-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/p1u6faacxz3wr63h6vhe9/bailey-wade-half-drunk-and-honest-mp3.mp3?rlkey=2w5bktvw5t28jgae8nf3eo5hy&raw=1",
-          "artistId": "bailey-wade",
           "introClips": []
         },
         {
@@ -6130,36 +6080,6 @@
           "introClips": []
         },
         {
-          "id": "text_from_god",
-          "title": "Text from God",
-          "artist": "Avery Ivey",
-          "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-text-from-god-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/rbq49kx031ncycvcr12hh/Avery-Ivey-Text-from-God-Master-v14.mp3?rlkey=je3m4idfyavkobyfqdr3jkfsp&raw=1",
-          "artistId": "avery-ivey",
-          "introClips": []
-        },
-        {
-          "id": "elliott-kessler-were-all-in-this-together",
-          "title": "We're All In this Together",
-          "artist": "Elliott Kessler",
-          "album": "What I Do From Here",
-          "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-were-all-in-this-together-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/1ilg9xa2k3ukwr9rita3e/elliott-kessler-all-in-the-together-MP3-V2.mp3?rlkey=htzvtrr5fk857xk2b8p2xiawi&raw=1",
-          "artistId": "elliott-kessler",
-          "introClips": []
-        },
-        {
-          "id": "brightons-were-all-in-this-together",
-          "title": "We're All In this Together",
-          "artist": "Brightons",
-          "album": "The Last Good Summer",
-          "cover": "https://raw.githubusercontent.com/stevep999/brightons/main/images/covers/brightons-were-all-in-this-together-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/yoas7vnwozxomc10765lw/brightons-were-all-in-this-together-mp3.mp3?rlkey=92mj20l7z24ybn44vokc8o1mu&raw=1",
-          "artistId": "brightons",
-          "introClips": []
-        },
-        {
           "id": "if_tonight_would_never_end",
           "title": "If Tonight Would Never End",
           "artist": "Vincent Cole",
@@ -6180,13 +6100,223 @@
           "introClips": []
         },
         {
-          "id": "brent-alan-smoke",
-          "title": "Smoke",
-          "artist": "Brent Alan",
-          "album": "One More Day",
-          "cover": "https://raw.githubusercontent.com/SteveP999/brent-alan/main/images/covers/brent-alan-smoke-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/glbb4ub8u9hpjxl50es51/brent-alan-smoke-mp3.mp3?rlkey=zndu3q6kuhkrnheerjxxbpv7h&st=k7nct3vz&raw=1",
-          "artistId": "brent-alan",
+          "id": "avery-ivey-sweet-lies",
+          "title": "Sweet Lies",
+          "artist": "Avery Ivey",
+          "album": "Out of Focus",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-sweet-lies-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/cx8mgy1stktvhoyayyyby/Avery-Ivey-Sweet-Lies-Humanized-Master.mp3?rlkey=iahll8jtqi9lfae297b7dj6f7&raw=1",
+          "artistId": "avery-ivey",
+          "introClips": []
+        },
+        {
+          "id": "avery-ivey-less-afraid",
+          "title": "Less Afraid",
+          "artist": "Avery Ivey",
+          "album": "Out of Focus",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-less-afraid-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/agq4c9u68uxssa1haniwu/Avery-Ivey-Less-Afraid-V2-Master.mp3?rlkey=c7r3gld4yt6b4w8if9ntcwgyu&st=nyfu4023&raw=1",
+          "artistId": "avery-ivey",
+          "introClips": []
+        },
+        {
+          "id": "lookin_ok_wf",
+          "title": "Lookin' OK",
+          "artist": "Avery Ivey",
+          "album": "Wildflower Soundtrack",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/vintage-“lookin’-okay”-album-cover-3.png",
+          "audio": "https://www.dropbox.com/scl/fi/g86945p26fyhdxac26g6w/Lookin-OK-Soft-Place-to-Fall-Version-Mastered-MP3.mp3?rlkey=7ijsuwcy5r2leswcobsc34ja4&raw=1",
+          "artistId": "avery-ivey",
+          "introClips": []
+        },
+        {
+          "id": "cheap-silver-i-m-a-fool",
+          "title": "I'm a Fool",
+          "artist": "Cheap Silver",
+          "album": "Bad Luck & Bright Lights",
+          "cover": "https://raw.githubusercontent.com/SteveP999/cheap-silver/main/images/covers/cheap-silver-im-a-fool-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/m9ejpeot7312rloxzpr5s/I-m-a-Fool.mp3?rlkey=utndatzop1a8y1ot8g0hhsdas&raw=1",
+          "artistId": "cheap-silver",
+          "introClips": []
+        },
+        {
+          "id": "daniel-kincaid-give-or-take",
+          "title": "Give or Take",
+          "artist": "Daniel Kincaid",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-give-or-take-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/sdk5jqmy99lxryl50z8ox/Daniel-Kincaid-Give-or-Take-V2-Acoustic-Wildcard-Humanized-Master.mp3?rlkey=kg8jdgccdy7nohn71yttnnwi9&raw=1",
+          "artistId": "daniel-kincaid",
+          "introClips": []
+        },
+        {
+          "id": "darrell-clayborn-you-used-to-like-that-about-me",
+          "title": "You Used to Like That About Me",
+          "artist": "Darrell Clayborn",
+          "album": "Heartbroke Fool",
+          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-you-used-to-like-that-about-me-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/in7wxlj4qv6d2pa2ibryk/darrell-clayborn-you-used-to-like-that-about-me-MP3-mastered.mp3?rlkey=3kk51c3opabpvein5l0ct1j35&raw=1",
+          "artistId": "darrell-clayborn",
+          "introClips": []
+        },
+        {
+          "id": "elliott-kessler-promises-i-broke",
+          "title": "Promises I Broke",
+          "artist": "Elliott Kessler",
+          "album": "What I Do From Here",
+          "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-promises-i-broke-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/ilkswy3umjlipuejxbtgo/elliott-kessler-promises-I-broke.mp3?rlkey=ogsp0f9ufpdpqi592v3j6ej4d&st=he27d22e&raw=1",
+          "artistId": "elliott-kessler",
+          "introClips": []
+        },
+        {
+          "id": "faint-fever-bruises-on-my-memory",
+          "title": "Bruises on my Memory",
+          "artist": "Faint Fever",
+          "album": "What It Cost",
+          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/faint-fever-bruises-on-my-memory-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/f7jsbx5vshuv52h33blgf/Faint-Fever-Bruises-on-My-Memory-Humanized-Master.mp3?rlkey=eoravzla410qwohi49n7qiuwh&raw=1",
+          "artistId": "faint-fever",
+          "introClips": []
+        },
+        {
+          "id": "harlan-rhodes-i-freeze",
+          "title": "I Freeze",
+          "artist": "Harlan Rhodes",
+          "album": "Ashes and Rain",
+          "cover": "https://raw.githubusercontent.com/SteveP999/harlan-rhodes/main/images/covers/harlan-rhodes-i-freeze-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/bohg5p3dcen1cznlrhvzv/harlan-rhodes-i-freeze-MP3-mastered.mp3?rlkey=g3brze3ltmmcfwm31ztcqd2lq&raw=1",
+          "artistId": "harlan-rhodes",
+          "introClips": []
+        },
+        {
+          "id": "silence_dont_scare_me",
+          "title": "Silence Don't Scare Me Anymore",
+          "artist": "Hello Texas",
+          "album": "That Texas Sound",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-silence-don't-scare-me-anymore-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/9wl11kdagwdsp5h8s0sy6/hello-texas-silence-dont-scare-me-anymore-mp3.mp3?rlkey=zwha59nz115icszj90blqf0xp&raw=1",
+          "artistId": "hello-texas",
+          "introClips": []
+        },
+        {
+          "id": "hill-country-line-i-can-t-take-it-back",
+          "title": "I Can't Take It Back",
+          "artist": "Hill Country Line",
+          "album": "No Straight Lines",
+          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-i-can-t-take-it-back-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/iecbh2p7cdrvllxplyiim/hill-country-line-i-cant-take-it-back-MP3-mastered.mp3?rlkey=eeigb917abjk6qm0ai9ihlozp&st=xzqzi7et&raw=1",
+          "artistId": "hill-country-line",
+          "introClips": []
+        },
+        {
+          "id": "hill-country-line-somewhere-in-the-middle",
+          "title": "Somewhere In the Middle",
+          "artist": "Hill Country Line",
+          "album": "No Straight Lines",
+          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-somewhere-in-the-middle-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/132js6by3ws15kq6c0b1o/somehwere-in-the-middle-hill-country-line-MP3-mastered.mp3?rlkey=iixsa4hrvw2jni25t8218yvzj&raw=1",
+          "artistId": "hill-country-line",
+          "introClips": []
+        },
+        {
+          "id": "lori-hayes-closer",
+          "title": "Closer",
+          "artist": "Lori Hayes",
+          "album": "Wild Heart",
+          "cover": "https://raw.githubusercontent.com/SteveP999/lori-hayes/main/images/covers/lori-hayes-closer-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/2mu7bsy8sa6ccm08zr290/Lori-Hayes-Closer-V1-Single-Master.mp3?rlkey=zw39hpn20yiq9ynynv2n6sdq8&raw=1",
+          "artistId": "lori-hayes",
+          "introClips": []
+        },
+        {
+          "id": "night-shift-all-aboard",
+          "title": "All Aboard!",
+          "artist": "Night Shift",
+          "album": "No Rules Tonight",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-all-aboard-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/iv7wintv5g3skt3qjt8dt/Night-Shift-All-Aboard-MP3-Master.mp3?rlkey=qgk8qqnl13txdy7h9d1hacf1x&raw=1",
+          "artistId": "night-shift",
+          "introClips": []
+        },
+        {
+          "id": "signallocked",
+          "title": "Locked in the Lights",
+          "artist": "PULSE7",
+          "album": "Endless Echo",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-locked-in-the-lights-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/wbhj4uwoehrhha5ilij88/PULSE7-locked-in-the-lights-MP3-mastered.mastered.mp3?rlkey=hw51uoix2ey5up7w85pghfek8&st=035j7ms3&raw=1",
+          "artistId": "pulse7",
+          "introClips": []
+        },
+        {
+          "id": "quiet-damage-anxiety",
+          "title": "anxiety",
+          "artist": "Quiet Damage",
+          "album": "It Doesn't Break All At Once",
+          "cover": "https://raw.githubusercontent.com/SteveP999/quiet-damage/main/images/covers/quiet-damage-anxiety-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/koy660rgfv536qhuq8fxe/quiet-damage-anxiety-mp3.mp3?rlkey=3awn8ayjm0uwffl2rocpjy4ie&st=j2pua36r&raw=1",
+          "artistId": "quiet-damage",
+          "introClips": []
+        },
+        {
+          "id": "september-skies-sunlight",
+          "title": "Sunlight",
+          "artist": "September Skies",
+          "album": "One Move at a Time",
+          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-sunlight-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/frndlpup82wf7xd378vd4/september-skies-sunlight-MP3-mastered.mp3?rlkey=f1etubb3bigl0wz74gxz2qi0n&raw=1",
+          "artistId": "september-skies",
+          "introClips": []
+        },
+        {
+          "id": "september-skies-moment-to-live",
+          "title": "Moment to Live",
+          "artist": "September Skies",
+          "album": "One Move at a Time",
+          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-moment-to-live-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/b0gq0xfl1tzelkwztw8s8/september-skies-moment-to-live.mp3?rlkey=lgry7yd1dcy4pj765j2h12k84&raw=1",
+          "artistId": "september-skies",
+          "introClips": []
+        },
+        {
+          "id": "steve-scott-black-eyed-angel",
+          "title": "Black-Eyed Angel",
+          "artist": "Steve Scott",
+          "album": "The Roads I've Taken",
+          "cover": "https://raw.githubusercontent.com/SteveP999/steve-scott/main/images/covers/steve-scott-black-eyed-angel-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/kxyyfgq4c3lgbvh0z5xya/steve-scott-black-eyed-angel-V1-Acc-and-Man-MP3-mastered.mp3?rlkey=08qn82pkg0sfn0ra20p3v02ix&raw=1",
+          "artistId": "steve-scott",
+          "introClips": []
+        },
+        {
+          "id": "the-long-weekend-a-little-more-of-you",
+          "title": "A Little More of You",
+          "artist": "The Long Weekend",
+          "album": "No Particular Hurry",
+          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-a-little-more-of-you-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/n7an5dab3r1r7yg707td0/long-weekend-a-little-more-of-you-MP3.mp3?rlkey=lpxntbk52sbbxj7l2iuq8sw56&raw=1",
+          "artistId": "the-long-weekend",
+          "introClips": []
+        },
+        {
+          "id": "the-long-weekend-anywhere-but-here",
+          "title": "Anywhere But Here",
+          "artist": "The Long Weekend",
+          "album": "No Particular Hurry",
+          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-anywhere-but-here-ALBUM-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/lfiqobshy4jpy4kdp2kbl/the-long-weekend-anywhere-but-here-MP3-mastered.mp3?rlkey=mfc9rdzd4dsau4gtsj1cofykr&raw=1",
+          "artistId": "the-long-weekend",
+          "introClips": []
+        },
+        {
+          "id": "west-wind-drifters-sweet-and-easy",
+          "title": "Sweet and Easy",
+          "artist": "West Wind Drifters",
+          "album": "The West Wind Drifters",
+          "cover": "https://raw.githubusercontent.com/SteveP999/west-wind-drifters/main/images/covers/sweet-and-easy-quartet-at-sunset.png",
+          "audio": "https://www.dropbox.com/scl/fi/y2fkexjfs7unixbg81kw0/West-Wind-Drifters-Sweet-and-Easy-Dads-Record-Player-Edition.mp3?rlkey=adwn0kckjq1tlcbjtec41diy8&raw=1",
+          "artistId": "west-wind-drifters",
           "introClips": []
         }
       ],
@@ -6284,42 +6414,6 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Rio-Valencia/main/images/covers/rio-valencia-no-te-vas-you-dont-leave-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/1etgax05sxjqo2m55h78v/No-Te-Vas-You-Don-t-Leave-Mastered-MP3.mp3?rlkey=0e3ue4n3vhpl9uppv3nzh8v33&raw=1",
           "artistId": "rio-valencia"
-        },
-        {
-          "id": "september-skies-one-move-at-a-time",
-          "title": "One Move at a Time",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-one-move-at-a-time-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/d1e4kiyy4xme7g4656jrt/one-move-at-a-time-live-premier.mp3?rlkey=6acr74q1omxqu2h9kze6xr0h0&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-moment-to-live",
-          "title": "Moment to Live",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-moment-to-live-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/b0gq0xfl1tzelkwztw8s8/september-skies-moment-to-live.mp3?rlkey=lgry7yd1dcy4pj765j2h12k84&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-life-in-the-light",
-          "title": "Life in the Light",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-life-in-the-light-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/gmsamup3bfiiwb0libxop/september-skies-life-in-the-light-mp3.mp3?rlkey=mhxx75x2xqf5k5esdt6joqstt&raw=1",
-          "artistId": "september-skies"
-        },
-        {
-          "id": "september-skies-perfectly-imperfect",
-          "title": "Perfectly Imperfect",
-          "artist": "September Skies",
-          "album": "One Move at a Time",
-          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-perfectly-imperfect-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/lg6e6m5qbxuuh41uuggww/silent-oblivion-perfectly-imperfect.mp3.mp3?rlkey=eja1hfky1z793h9jtstd271bj&raw=1",
-          "artistId": "september-skies"
         },
         {
           "id": "cruisin",
@@ -7829,6 +7923,33 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/quincy-cade/main/images/covers/quincy-cade-yesterdays-girl-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/mm952hx0fm1jqv8qatwc8/quincy-cade-yesterdays-girl-mp3.mp3?rlkey=kct0tprfs60a8blhk8bk463s3&raw=1",
           "artistId": "quincy-cade"
+        },
+        {
+          "id": "the-long-weekend-while-i-still-want-to-go",
+          "title": "While I Still Want to Go",
+          "artist": "The Long Weekend",
+          "album": "No Particular Hurry",
+          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-while-i-still-want-to-go-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/wnx70bcmxpaiovd48ye8m/The-Long-Weekend-While-I-Still-Wanna-Go-Humanized-Master.mp3?rlkey=jax6r2jxqp8dbf9ntl10dzblv&raw=1",
+          "artistId": "the-long-weekend"
+        },
+        {
+          "id": "the-long-weekend-i-freeze",
+          "title": "I Freeze",
+          "artist": "The Long Weekend",
+          "album": "No Particular Hurry",
+          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-i-freeze-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/rdzjiv1ootvy8v1qp42so/long-weekend-i-freeze-MP3-mastered.mp3?rlkey=a4sy92rbud58a65iyavn2rsqj&raw=1",
+          "artistId": "the-long-weekend"
+        },
+        {
+          "id": "the-long-weekend-all-the-time-in-the-world",
+          "title": "All The Time in the World",
+          "artist": "The Long Weekend",
+          "album": "No Particular Hurry",
+          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-all-the-time-in-the-world-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/y7jmzpl6dwbygoym0f0qn/The-Long-Weekend-All-the-Time-in-the-World-MP3-Master.mp3?rlkey=z5f617v860u6quy3s19izf2ht&raw=1",
+          "artistId": "the-long-weekend"
         }
       ]
     },
@@ -7845,303 +7966,6 @@
       "type": "curated",
       "tracks": [
         {
-          "id": "hello-texas-till-death",
-          "title": "Till Death",
-          "artist": "Hello Texas",
-          "album": "Messin' Round",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-till-death-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/masa847shljuyztfu42dz/hello-texas-till-Death-mp3-v1.mp3?rlkey=hol2e2uzhfqpa4bbnenu1z8om&raw=1",
-          "artistId": "hello-texas"
-        },
-        {
-          "id": "backroads_after_rain",
-          "title": "Backroads After Rain",
-          "artist": "Avery Ivey",
-          "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-backroads-after-rain-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/inkygtk375ok8gflb4fsr/Backroads-After-Rain-Mastered-MP3.mp3?rlkey=2w7ub4g23co3z1a125ghx5pzh&raw=1",
-          "artistId": "avery-ivey"
-        },
-        {
-          "id": "burn_it_down",
-          "title": "Burn It Down",
-          "artist": "Avery Ivey",
-          "album": "Somewhere in the Middle",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-burn-it-down-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/88z4a3jtfmx4c3f7rv5rr/Avery-Ivey-Burn-it-Down-Master-mp3-1.mp3?rlkey=ojbbd704yy2tvuk4cvd9lm3fp&raw=1",
-          "artistId": "avery-ivey"
-        },
-        {
-          "id": "brent-alan-smoke",
-          "title": "Smoke",
-          "artist": "Brent Alan",
-          "album": "One More Day",
-          "cover": "https://raw.githubusercontent.com/SteveP999/brent-alan/main/images/covers/brent-alan-smoke-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/glbb4ub8u9hpjxl50es51/brent-alan-smoke-mp3.mp3?rlkey=zndu3q6kuhkrnheerjxxbpv7h&st=k7nct3vz&raw=1",
-          "artistId": "brent-alan"
-        },
-        {
-          "id": "ivey-wilder-tomorrow-never-comes",
-          "title": "Tomorrow Never Comes",
-          "artist": "Ivey Wilder",
-          "album": "Black and White",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Ivey-Wilder/main/images/covers/ivey-wilder-tomorrow-never-comes-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/7bdpevq44m491ygp0gk5i/avery-ivey-tomorrow-never-comes-mp3.mp3?rlkey=2qx7l8yjjnwb2wyiaptkpryau&raw=1",
-          "artistId": "ivey-wilder"
-        },
-        {
-          "id": "vanta-if-i-know-me",
-          "title": "If I Know Me",
-          "artist": "Vanta",
-          "album": "Eclipse",
-          "cover": "https://raw.githubusercontent.com/SteveP999/vanta/main/images/covers/vanta-if-i-know-me-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/um1xgnlosgtk3ngrdrucf/vanta-if-I-know-me-mp3.mp3?rlkey=z0pq6mfr6wo1ogkj7uq741ya5&raw=1",
-          "artistId": "vanta"
-        },
-        {
-          "id": "elliott-kessler-promises-i-broke",
-          "title": "Promises I Broke",
-          "artist": "Elliott Kessler",
-          "album": "What I Do From Here",
-          "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-promises-i-broke-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/ilkswy3umjlipuejxbtgo/elliott-kessler-promises-I-broke.mp3?rlkey=ogsp0f9ufpdpqi592v3j6ej4d&st=he27d22e&raw=1",
-          "artistId": "elliott-kessler"
-        },
-        {
-          "id": "elliott-kessler-why-do-i-care",
-          "title": "Why Do I Care?",
-          "artist": "Elliott Kessler",
-          "album": "What I Do From Here",
-          "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-why-do-i-care-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/ep1gzofp04fbdk2m5anrn/Why-Do-I-Care_.mp3?rlkey=1g288nkhl93a1nhqoj655kooe&st=xtebux6n&raw=1",
-          "artistId": "elliott-kessler"
-        },
-        {
-          "id": "quiet-damage-nothing-personal",
-          "title": "Nothing Personal",
-          "artist": "Quiet Damage",
-          "album": "It Doesn't Break All At Once",
-          "cover": "https://raw.githubusercontent.com/SteveP999/quiet-damage/main/images/covers/quiet-damage-nothing-personal-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/ipjq6l57u5ntbyy86hp16/quiet-damage-nothing-personal-MP3-mastered.mp3?rlkey=vrqi2zamru1b1duzie1eb75dm&raw=1",
-          "artistId": "quiet-damage"
-        },
-        {
-          "id": "parsons-cross-where-are-you-lord",
-          "title": "Where Are You, Lord?",
-          "artist": "Parsons Cross",
-          "album": "Into the Light",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Parsons-Cross/main/images/covers/parsons-cross-where-are-you-lord-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/bpmsjrhvgatb0uknxxk5n/parsons-cross-where-are-you-lord-MP3-mastered.mp3?rlkey=zfflej8hty1ltcbf4ctwlubob&raw=1",
-          "artistId": "parsons-cross"
-        },
-        {
-          "id": "parsons-cross-full-heart",
-          "title": "Full Heart",
-          "artist": "Parsons Cross",
-          "album": "Out of the Darkness",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Parsons-Cross/main/images/covers/parsons-cross-full-heart-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/ywk73qazfkjrckngvia1o/parsons-cross-full-heart-mp3-mastered.mp3?rlkey=kkshbxulsomqyel182gg3hhot&raw=1",
-          "artistId": "parsons-cross"
-        },
-        {
-          "id": "bailey-wade-well-enough",
-          "title": "Well Enough",
-          "artist": "Bailey Wade",
-          "album": "Queen of Broken Hearts",
-          "cover": "https://raw.githubusercontent.com/SteveP999/bailey-wade/main/images/covers/bailey-wade-well-enough-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/cfuuunesvq4u2302odhdb/bailey-wade-well-enough-MP3-mastered.mp3?rlkey=1n0zggktfnpd65cnwcs4bw7n3&raw=1",
-          "artistId": "bailey-wade"
-        },
-        {
-          "id": "bailey-wade-close-to-taylor",
-          "title": "Close to Taylor",
-          "artist": "Bailey Wade",
-          "album": "Queen of Broken Hearts",
-          "cover": "https://raw.githubusercontent.com/SteveP999/bailey-wade/main/images/covers/bailey-wade-close-to-taylor-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/paoth12bez8u9bf7cv1d1/bailey-wade-close-to-taylor-MP3-mastered.mp3?rlkey=n083fmvv1sda6hwhto0ui013x&raw=1",
-          "artistId": "bailey-wade"
-        },
-        {
-          "id": "daniel-kincaid-never-say-forever-acoustic",
-          "title": "Never Say Forever",
-          "artist": "Daniel Kincaid",
-          "album": "All of It",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-cover(1).png",
-          "audio": "https://www.dropbox.com/scl/fi/0wmi4p9yigrykcje9gc47/Daniel-Kincaid-Never-Say-Forever-Acoustic-Humanized-Master.mp3?rlkey=h3xo7yy3vlq22qbu86sqm5kky&raw=1",
-          "artistId": "daniel-kincaid"
-        },
-        {
-          "id": "cheap-silver-i-m-a-fool",
-          "title": "I'm a Fool",
-          "artist": "Cheap Silver",
-          "album": "Bad Luck & Bright Lights",
-          "cover": "https://raw.githubusercontent.com/SteveP999/cheap-silver/main/images/covers/cheap-silver-im-a-fool-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/m9ejpeot7312rloxzpr5s/I-m-a-Fool.mp3?rlkey=utndatzop1a8y1ot8g0hhsdas&raw=1",
-          "artistId": "cheap-silver"
-        },
-        {
-          "id": "ivey-wilder-if-i-know-me",
-          "title": "If I Know Me",
-          "artist": "Ivey Wilder",
-          "album": "Black and White",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Ivey-Wilder/main/images/covers/ivey-wilder-if-i-know-me-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/8o4r9wpp6aeinhk5xym60/If-I-Know-Me-Ivey-Wilder-Dark-Heavy-Post-Grunge-Version-A.wav?rlkey=bqk8045vh8dqainntw4ostru3&st=q2jb7cyw&raw=1",
-          "artistId": "ivey-wilder"
-        },
-        {
-          "id": "ivey-wilder-the-truth-dont-lie",
-          "title": "The Truth Don't Lie",
-          "artist": "Ivey Wilder",
-          "album": "Black and White",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Ivey-Wilder/main/images/covers/ivey-wilder-the-truth-dont-lie-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/bj2nl9dkcvhct8401lgf8/IVEY-WILDER-Truth-Don-t-Lie.mp3?rlkey=ob8bomdpoe5rn9qoavspqazxg&st=rss7q639&raw=1",
-          "artistId": "ivey-wilder"
-        },
-        {
-          "id": "lori-hayes-don-t-need-permission",
-          "title": "Don't Need Permission",
-          "artist": "Lori Hayes",
-          "album": "Wild Heart",
-          "cover": "https://raw.githubusercontent.com/SteveP999/lori-hayes/main/images/covers/lori-hayes-don-t-need-permission-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/x7ivbea6kkeh09kgjru15/Don-t-Need-Permission-Lori-Hayes-Streaming-Master.mp3?rlkey=3tr4jucvmqmydfv2ynbuvm2ir&st=601vreac&raw=1",
-          "artistId": "lori-hayes"
-        },
-        {
-          "id": "the-long-weekend-anywhere-but-here",
-          "title": "Anywhere But Here",
-          "artist": "The Long Weekend",
-          "album": "No Particular Hurry",
-          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-anywhere-but-here-ALBUM-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/lfiqobshy4jpy4kdp2kbl/the-long-weekend-anywhere-but-here-MP3-mastered.mp3?rlkey=mfc9rdzd4dsau4gtsj1cofykr&raw=1",
-          "artistId": "the-long-weekend"
-        },
-        {
-          "id": "vincent-cole-buy-the-moon-another-round",
-          "title": "Buy the Moon Another Round",
-          "artist": "Vincent Cole",
-          "album": "Another Round",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Vincent-Cole/main/images/covers/vincent-cole-buy-the-moon-another-round-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/x8ds24yuu3bware1uogdg/Buy-the-Moon-Another-Round-MP3-mastered.mp3?rlkey=tji79kqyjdcik1re18o7thmiy&raw=1",
-          "artistId": "vincent-cole"
-        },
-        {
-          "id": "darrell-clayborn-what-d-i-do",
-          "title": "What'd I Do?",
-          "artist": "Darrell Clayborn",
-          "album": "Heartbroke Fool",
-          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-what-d-i-do-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/94bvbl6z6wlm4nbuhj8e4/darrell-clayborn-whatd-i-do-WAV-mastered.mp3?rlkey=rewk4w7hw6xdw8qnls7rbuvnk&raw=1",
-          "artistId": "darrell-clayborn"
-        },
-        {
-          "id": "hill-country-line-i-ll-see-you-there",
-          "title": "I'll See You There",
-          "artist": "Hill Country Line",
-          "album": "No Straight Lines",
-          "cover": "https://raw.githubusercontent.com/SteveP999/hill-country-line/main/images/covers/hill-country-line-i-ll-see-you-there-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/lf01rofrvug5q3gv9y0wk/hill-country-line-ill-see-you-there-MP3-mastered.mp3?rlkey=5ikfv9jovwwwfyvcg2pztzi22&raw=1",
-          "artistId": "hill-country-line"
-        },
-        {
-          "id": "lori-hayes-dont-cost-nothin",
-          "title": "Don't Cost Nothin'",
-          "artist": "Lori Hayes",
-          "album": "Wild Heart",
-          "cover": "https://raw.githubusercontent.com/SteveP999/lori-hayes/main/images/covers/lori-hayes-dont-cost-nothin-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/o7pr6597qtyokfj34tco8/lori-hayes-dont-cost-nuthin-mp3.mp3?rlkey=pl7tvgs4ngb96xtkiiqh3paim&st=c5gun209&raw=1",
-          "artistId": "lori-hayes"
-        },
-        {
-          "id": "lori-hayes-walk-away-clean",
-          "title": "Walk Away Clean",
-          "artist": "Lori Hayes",
-          "album": "Wild Heart",
-          "cover": "https://raw.githubusercontent.com/SteveP999/lori-hayes/main/images/covers/lori-hayes-walk-away-clean-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/xw51xywduz1ycbc5fkquo/lori-hayes-walk-away-clean-mp3.mp3?rlkey=6plsxqk8yejowny6l58e6vlmb&st=5wj7ar45&raw=1",
-          "artistId": "lori-hayes"
-        },
-        {
-          "id": "avery-ivey-i-freeze",
-          "title": "I Freeze",
-          "artist": "Avery Ivey",
-          "album": "Out of Focus",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-i-freeze-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/xu1c19dro1nbr7jd4yb0f/avery-ivey-i-freeze-MP3-mastered.mp3?rlkey=2t36vpwoowvr86q6l3e48pbk0&raw=1",
-          "artistId": "avery-ivey"
-        },
-        {
-          "id": "darrell-clayborn-dead-man-walking",
-          "title": "Dead Man Walking",
-          "artist": "Darrell Clayborn",
-          "album": "Heartbroke Fool",
-          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-dead-man-walking-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/j5wh0m3aev7m3s4v6ljsm/darrell-clayborn-dead-man-walking-MP3-mastered.mp3?rlkey=6uz8u1eh5fa8u7cfnojn22ozk&st=tzfqem15&raw=1",
-          "artistId": "darrell-clayborn"
-        },
-        {
-          "id": "darrell-clayborn-how-could-you",
-          "title": "How Could You?",
-          "artist": "Darrell Clayborn",
-          "album": "Heartbroke Fool",
-          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-how-could-you-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/lmehqitsgxomxexzgznxc/darell-clayborn-how-could-you-MP3-mastered.mp3?rlkey=g8el2eyc2m8ky6ymdlqt0f1tp&st=hpk4medw&raw=1",
-          "artistId": "darrell-clayborn"
-        },
-        {
-          "id": "darrell-clayborn-i-ll-come-home-early",
-          "title": "I'll Come Home Early",
-          "artist": "Darrell Clayborn",
-          "album": "Heartbroke Fool",
-          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-i-ll-come-home-early-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/xeq3mu6pdg1p241rkclwb/darrell-clayborn-ill-come-home-early-MP3-mastered.mp3?rlkey=f9bw58iv0to9hb76wvb6upzw1&st=3uyizh0m&raw=1",
-          "artistId": "darrell-clayborn"
-        },
-        {
-          "id": "elliott-kessler-dead-man-walking",
-          "title": "Dead Man Walking",
-          "artist": "Elliott Kessler",
-          "album": "What I Do From Here",
-          "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-dead-man-walking-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/2inmf1whm9ud4jmfzweaa/elliott-kessler-dead-man-walking-MP3-mastered.mp3?rlkey=xduvkbbd0rbsod7p5hhoa269o&st=96eisloa&raw=1",
-          "artistId": "elliott-kessler"
-        },
-        {
-          "id": "faint-fever-don-t-give-up",
-          "title": "Don't Give Up",
-          "artist": "Faint Fever",
-          "album": "What It Cost",
-          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/mirrored-glances-behind-rain-streaked-glass-(3).png",
-          "audio": "https://www.dropbox.com/scl/fi/wvw6a0n97rc36fi4ysn0x/faint-fever-dont-give-up-MP3-she-Chorus-mastered.mp3?rlkey=5ubllmxqvugy5wgzg2ll1dg0g&st=dy9ifaqx&raw=1",
-          "artistId": "faint-fever"
-        },
-        {
-          "id": "hello-texas-i-ll-see-you-there",
-          "title": "I'll See You There",
-          "artist": "Hello Texas",
-          "album": "That Texas Sound",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-i-ll-see-you-there-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/9ilpmdt0sxb2gm5gpllf4/hello-texas-ill-see-you-there-MP3-mastered.mp3?rlkey=qc6nrmacgok9fxx3men9ughlz&st=fig79uw7&raw=1",
-          "artistId": "hello-texas"
-        },
-        {
-          "id": "hello-texas-that-s-just-the-way-i-am",
-          "title": "That's Just The Way I Am",
-          "artist": "Hello Texas",
-          "album": "Messin' Round",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-that-s-just-the-way-i-am-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/joqpakk12crzkhb1eor48/hello-texas-thats-just-the-way-i-am-MP3-mastered.mp3?rlkey=3xcd82rc8elgc0wco1s3nkako&st=i87aiyt1&raw=1",
-          "artistId": "hello-texas"
-        },
-        {
-          "id": "pulse7-final-take",
-          "title": "Final Take",
-          "artist": "PULSE7",
-          "album": "Endless Echo",
-          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-final-take-cover-corrected-(1).png",
-          "audio": "https://www.dropbox.com/scl/fi/nlef7sm1zki0azie7iw94/pulse7-final-take-MP3-BrokenBeat-Ver3-mastered.mp3?rlkey=tolhc00xtb3ctm1mu4ev4ovla&st=cuy8al56&raw=1",
-          "artistId": "pulse7"
-        },
-        {
           "id": "steve-scott-black-eyed-angel",
           "title": "Black-Eyed Angel",
           "artist": "Steve Scott",
@@ -8149,6 +7973,132 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/steve-scott/main/images/covers/steve-scott-black-eyed-angel-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/kxyyfgq4c3lgbvh0z5xya/steve-scott-black-eyed-angel-V1-Acc-and-Man-MP3-mastered.mp3?rlkey=08qn82pkg0sfn0ra20p3v02ix&raw=1",
           "artistId": "steve-scott"
+        },
+        {
+          "id": "west-wind-drifters-that-kind-of-magic",
+          "title": "That Kind of Magic",
+          "artist": "West Wind Drifters",
+          "album": "The West Wind Drifters",
+          "cover": "https://raw.githubusercontent.com/SteveP999/west-wind-drifters/main/images/covers/west-wind-drifters-that-kind-of-magic-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/ms0qaxx9a9mty97yed5ny/West-Wind-Drifters-That-Kind-of-Magic-Dads-Record-Player-Edition.mp3?rlkey=tufftu7mby2jotm6nl0e85uch&raw=1",
+          "artistId": "west-wind-drifters"
+        },
+        {
+          "id": "september-skies-sunlight",
+          "title": "Sunlight",
+          "artist": "September Skies",
+          "album": "One Move at a Time",
+          "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-sunlight-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/frndlpup82wf7xd378vd4/september-skies-sunlight-MP3-mastered.mp3?rlkey=f1etubb3bigl0wz74gxz2qi0n&raw=1",
+          "artistId": "september-skies"
+        },
+        {
+          "id": "darrell-clayborn-you-used-to-like-that-about-me",
+          "title": "You Used to Like That About Me",
+          "artist": "Darrell Clayborn",
+          "album": "Heartbroke Fool",
+          "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-you-used-to-like-that-about-me-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/in7wxlj4qv6d2pa2ibryk/darrell-clayborn-you-used-to-like-that-about-me-MP3-mastered.mp3?rlkey=3kk51c3opabpvein5l0ct1j35&raw=1",
+          "artistId": "darrell-clayborn"
+        },
+        {
+          "id": "night-shift-t-g-i-f",
+          "title": "T.G.I.F.",
+          "artist": "Night Shift",
+          "album": "No Rules Tonight",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-t-g-i-f-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/4izuiqprpzvg5lfe2zw7e/Night-Shift-TGIF-Humanized-Master.mp3?rlkey=qilacj01q0cbddk10ucsvz0ci&raw=1",
+          "artistId": "night-shift"
+        },
+        {
+          "id": "night-shift-all-aboard",
+          "title": "All Aboard!",
+          "artist": "Night Shift",
+          "album": "No Rules Tonight",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-all-aboard-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/iv7wintv5g3skt3qjt8dt/Night-Shift-All-Aboard-MP3-Master.mp3?rlkey=qgk8qqnl13txdy7h9d1hacf1x&raw=1",
+          "artistId": "night-shift"
+        },
+        {
+          "id": "avery-ivey-more-of-this",
+          "title": "More Of This",
+          "artist": "Avery Ivey",
+          "album": "Out of Focus",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-more-of-this-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/mx8j7yvwwsphiwrys6rvg/Avery-Ivey-More-of-This-Signature-V2-Humanized-Master.mp3?rlkey=er4ekjd2s2put1tmwyyg0c8z9&raw=1",
+          "artistId": "avery-ivey"
+        },
+        {
+          "id": "avery-ivey-out-of-focus",
+          "title": "Out of Focus",
+          "artist": "Avery Ivey",
+          "album": "Out of Focus",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery’s-golden-greenhouse-glance.png",
+          "audio": "https://www.dropbox.com/scl/fi/tt6acbwfztbmlwywe26md/Avery-Ivey-Out-of-Focus-Intimate-V2-Extended-String-Finale-Humanized-Master.mp3?rlkey=xzir47tmb7vmwqb9f6hj5182p&raw=1",
+          "artistId": "avery-ivey"
+        },
+        {
+          "id": "the-long-weekend-while-i-still-want-to-go",
+          "title": "While I Still Want to Go",
+          "artist": "The Long Weekend",
+          "album": "No Particular Hurry",
+          "cover": "https://raw.githubusercontent.com/SteveP999/the-long-weekend/main/images/covers/the-long-weekend-while-i-still-want-to-go-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/wnx70bcmxpaiovd48ye8m/The-Long-Weekend-While-I-Still-Wanna-Go-Humanized-Master.mp3?rlkey=jax6r2jxqp8dbf9ntl10dzblv&raw=1",
+          "artistId": "the-long-weekend"
+        },
+        {
+          "id": "daniel-kincaid-give-or-take",
+          "title": "Give or Take",
+          "artist": "Daniel Kincaid",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-give-or-take-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/sdk5jqmy99lxryl50z8ox/Daniel-Kincaid-Give-or-Take-V2-Acoustic-Wildcard-Humanized-Master.mp3?rlkey=kg8jdgccdy7nohn71yttnnwi9&raw=1",
+          "artistId": "daniel-kincaid"
+        },
+        {
+          "id": "lori-hayes-closer",
+          "title": "Closer",
+          "artist": "Lori Hayes",
+          "album": "Wild Heart",
+          "cover": "https://raw.githubusercontent.com/SteveP999/lori-hayes/main/images/covers/lori-hayes-closer-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/2mu7bsy8sa6ccm08zr290/Lori-Hayes-Closer-V1-Single-Master.mp3?rlkey=zw39hpn20yiq9ynynv2n6sdq8&raw=1",
+          "artistId": "lori-hayes"
+        },
+        {
+          "id": "elliott-kessler-bruises-on-my-memory",
+          "title": "Bruises on my Memory",
+          "artist": "Elliott Kessler",
+          "album": "What I Do From Here",
+          "cover": "https://raw.githubusercontent.com/SteveP999/elliott-kessler/main/images/covers/elliott-kessler-bruises-on-my-memory-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/cjfiym849awi7152ax9qe/Elliott-Kessler-Bruises-on-My-Memory-Humanized-Master.mp3?rlkey=me2ummztcfa5b2qqyn9f72ikr&raw=1",
+          "artistId": "elliott-kessler"
+        },
+        {
+          "id": "faint-fever-what-it-cost",
+          "title": "What it Cost",
+          "artist": "Faint Fever",
+          "album": "What It Cost",
+          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/faint-fever-what-it-cost-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/8njbiwdn1ffipem4xw1a4/Faint-Fever-What-It-Cost-Humanized-Master.mp3?rlkey=b6gw4w3pm3r055qdcdo6e2odd&st=jxiq6bvb&raw=1",
+          "artistId": "faint-fever"
+        },
+        {
+          "id": "pulse7-half-a-step",
+          "title": "Half a Step",
+          "artist": "PULSE7",
+          "album": "Endless Echo",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-half-a-step-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/fv38q8bn2loq81tsmof2a/pulse-7-half-a-step-VERSION1-MP3-mastered.mp3?rlkey=i5m2yefcgqz91xdjkkijseqze&st=n7k579yg&raw=1",
+          "artistId": "pulse7"
+        },
+        {
+          "id": "pulse7-reflex",
+          "title": "Reflex",
+          "artist": "PULSE7",
+          "album": "Endless Echo",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-reflex-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/fjejha2gzgexs9gd2az3n/pulse7-reflex-MP3-mastered.mp3?rlkey=sq802ekrnbm5oy7xo7vsa3puj&st=qhx64fu3&raw=1",
+          "artistId": "pulse7"
         },
         {
           "id": "vincent-cole-i-could-get-used-to-here",
@@ -8160,13 +8110,13 @@
           "artistId": "vincent-cole"
         },
         {
-          "id": "western-fires-cassette-hearts",
-          "title": "Cassette Hearts",
-          "artist": "Western Fires",
-          "album": "",
-          "cover": "",
-          "audio": "https://www.dropbox.com/scl/fi/jiou3u6jcqp83s9xdior4/western-fires-cassette-hearts-mp3.mp3?rlkey=c17jx51485n082lok27kavr7j&raw=1",
-          "artistId": "western-fires"
+          "id": "hello-texas-smoke-my-smoke",
+          "title": "Smoke My Smoke",
+          "artist": "Hello Texas",
+          "album": "That Texas Sound",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Hello-Texas/main/images/covers/hello-texas-smoke-my-smoke-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/f4zgaz4tc76q2j1y8hr3b/hello-texas-smoke-my-smoke-MP3-mastered.mp3?rlkey=6lvbuth3lcrg5hbjldasgpdwh&raw=1",
+          "artistId": "hello-texas"
         }
       ]
     },
