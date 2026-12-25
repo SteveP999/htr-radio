@@ -35,7 +35,7 @@
           "title": "Wildflower",
           "artist": "Avery Ivey",
           "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-wildflower-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/golden-hour-wildflower-album-cover-2.png",
           "audio": "https://www.dropbox.com/scl/fi/4cv8cbapu5lsqirgy4qen/Avery-Ivey-Wildflower-Mastered-MP3.mp3?rlkey=wskilk8augraewdddd7p9hhby&raw=1",
           "artistId": "avery-ivey"
         },
@@ -53,7 +53,7 @@
           "title": "Always the Almost",
           "artist": "Avery Ivey",
           "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-always-the-almost-cover-country.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/wistful-bridesmaid-at-twilight.png",
           "audio": "https://www.dropbox.com/scl/fi/wucmadfxsp7c4i46qp767/Avery-Ivey-Always-the-Almost-Country-Unreleased-MP3.mp3?rlkey=nwwa3bhbvhx2exwu5dzj0n9rd&raw=1",
           "artistId": "avery-ivey"
         },
@@ -125,7 +125,7 @@
           "title": "Wildflower",
           "artist": "Avery Ivey",
           "album": "Wildflower Soundtrack",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-wildflower-studio-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/golden-hour-wildflower-album-cover-2.png",
           "audio": "https://www.dropbox.com/scl/fi/9j5rxz2fv89abr2ucpv4y/Avery-Ivey-Wildflower-Mastered-MP3.mp3?rlkey=e0lksxoxx6zt239cxu0q8v3lc&raw=1",
           "artistId": "avery-ivey"
         },
@@ -224,7 +224,7 @@
           "title": "Lookin' OK",
           "artist": "Avery Ivey",
           "album": "Wildflower Soundtrack",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-lookin-okay-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/vintage-“lookin’-okay”-album-cover-3.png",
           "audio": "https://www.dropbox.com/scl/fi/g86945p26fyhdxac26g6w/Lookin-OK-Soft-Place-to-Fall-Version-Mastered-MP3.mp3?rlkey=7ijsuwcy5r2leswcobsc34ja4&raw=1",
           "artistId": "avery-ivey"
         },
@@ -242,7 +242,7 @@
           "title": "Burn It Down",
           "artist": "Avery Ivey",
           "album": "Somewhere in the Middle",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-somewhere-in-the-middle/avery-ivey-burn-it-down-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-burn-it-down-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/88z4a3jtfmx4c3f7rv5rr/Avery-Ivey-Burn-it-Down-Master-mp3-1.mp3?rlkey=ojbbd704yy2tvuk4cvd9lm3fp&raw=1",
           "artistId": "avery-ivey"
         },
@@ -259,7 +259,7 @@
           "id": "just_this_once",
           "title": "Just This Once",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
+          "album": "All of It",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-just-this-once-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/xfwjj7nwovh6s7gf5oy50/Just-This-Once-Mastered-MP3.mp3?rlkey=1phk6fx0ulbdwr0qpa7zdzjd6&raw=1",
           "artistId": "daniel-kincaid"
@@ -277,8 +277,8 @@
           "id": "every_little_maybe",
           "title": "Every Little Maybe",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-every-little-maybe-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-every-little-maybe-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/yqazu7n0kmft3lwjbl7u9/Daniel-Kincaid-Every-Little-Maybe-Album-Cut-Mastered-MP3.mp3?rlkey=d5wm2e19jp90fvh8jb3x1idv0&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -302,10 +302,10 @@
         },
         {
           "id": "running_out_of_reasons_acoustic",
-          "title": "Running Out of Reasons (Acoustic)",
+          "title": "Running Out of Reasons",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-running-out-of-reasons-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-running-out-of-reasons-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/wxb9d60j46233617z9np0/Running-Out-of-Reasons-STRIPPED-Mastered-MP3-v02.mp3?rlkey=4rfrumm5rsnfncbe7ft9p6j8k&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -313,26 +313,26 @@
           "id": "every_little_maybe_acoustic",
           "title": "Every Little Maybe (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-every-little-maybe-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/nd9rduu6whs4e1ux405xe/Every-Little-Maybe-Guitar-and-Vocals-Mastered-MP3.mp3?rlkey=0gjwex7bq2s3ueej92z54efq4&raw=1",
           "artistId": "daniel-kincaid"
         },
         {
           "id": "i_was_a_song_acoustic",
-          "title": "I Was a Song (Acoustic)",
+          "title": "I Was a Song",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-was-a-song-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-was-a-song-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/l16w4fgdxjj8bte180num/daniel-kincaid-i-was-a-song-acoustic-MP3-updated-mastered.mp3?rlkey=0h1x78e6nm2inkkoe2bj25ucq&raw=1",
           "artistId": "daniel-kincaid"
         },
         {
           "id": "already_gone_acoustic",
-          "title": "Already Gone (Acoustic)",
+          "title": "Already Gone",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-already-gone-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-already-gone-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/dmqu2pxxj7obdyeeporp5/Already-Gone-Acoustic-Mastered-MP3.mp3?rlkey=cnrkn2gcbn6j37adjx50hd6zy&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -340,7 +340,7 @@
           "id": "just_this_once_acoustic",
           "title": "Just This Once (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-just-this-once-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/dmp9xepktkg5lcozhipnl/Just-This-Once-Acoustic-Mastered-MP3.wav?rlkey=i188wzibt9uyzvjfuwa4bh4cp&raw=1",
           "artistId": "daniel-kincaid"
@@ -440,7 +440,7 @@
           "title": "No Rules Tonight",
           "artist": "Night Shift",
           "album": "No Rules Tonight",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-no-rules-tonight-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift_-no-rules-tonight-(6).png",
           "audio": "https://www.dropbox.com/scl/fi/y095y6udugo5czzvwjk9a/night-shift-no-rules-tonight-mp3.mp3?rlkey=jf20t7501lnj4e3ywn1do39ko&raw=1",
           "artistId": "night-shift"
         },
@@ -449,7 +449,7 @@
           "title": "Turn Me Up",
           "artist": "Night Shift",
           "album": "No Rules Tonight",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-turn-me-up-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift_-turn-me-up.png",
           "audio": "https://www.dropbox.com/scl/fi/ncplflnsdo9cp4o5ldgn3/night-shift-turn-me-up-mp3.mp3?rlkey=1w1zljwrr2y901ti1unhppdnw&raw=1",
           "artistId": "night-shift"
         },
@@ -458,7 +458,7 @@
           "title": "Housefire",
           "artist": "Night Shift",
           "album": "No Rules Tonight",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-housefire-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/housefire_-night-shift-brigade.png",
           "audio": "https://www.dropbox.com/scl/fi/begi3v87qfg2qdotlfw9c/night-shift-housefire-mp3.mp3?rlkey=u9p4rmbuzqcmtfy3moa821co3&raw=1",
           "artistId": "night-shift"
         },
@@ -557,7 +557,7 @@
           "title": "We Don't Miss",
           "artist": "PULSE7",
           "album": "Endless Echo",
-          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-we-dont-miss-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-we-dont-miss-cover-(1).png",
           "audio": "https://www.dropbox.com/scl/fi/ebabtss62r3ykf9p2f7s2/We-Don-t-Miss-Mastered-MP3.mp3?rlkey=b0vf9u40fw7guqel1c1ztu460&raw=1",
           "artistId": "pulse7"
         },
@@ -566,7 +566,7 @@
           "title": "Locked in the Lights",
           "artist": "PULSE7",
           "album": "Endless Echo",
-          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-signal-locked-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-locked-in-the-lights-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/49isq5ehrm5fxftjgbbdt/PULSE7-Signal-Locked-Mastered-MP3.mp3?rlkey=ewxlecqcld0za18lgj3e4nylb&raw=1",
           "artistId": "pulse7"
         },
@@ -1394,7 +1394,7 @@
           "title": "Hearts Racing",
           "artist": "Night Shift",
           "album": "No Rules Tonight",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-hearts-racing-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/rain-soaked-night-shift_-hearts-racing.png",
           "audio": "https://www.dropbox.com/scl/fi/rvksbrmd25kl66ot6m7rz/night-shift-hearts-racing-mp3.mp3?rlkey=f1ub15nhbdclmcvag0lzev4v3&raw=1",
           "artistId": "night-shift"
         },
@@ -1537,8 +1537,8 @@
           "id": "daniel-kincaid-two-tickets-to-anywhere",
           "title": "Two Tickets To Anywhere",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-two-tickets-to-anywhere-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-two-tickets-to-anywhere-cover(4).png",
           "audio": "https://www.dropbox.com/scl/fi/q9psdn077iar1wqr9c7vh/daniel-kincaid-two-tickets-to-anywere-studio-mp3.mp3?rlkey=roqzl8qzizmvoypnb9pna9uu8&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -1546,7 +1546,7 @@
           "id": "daniel-kincaid-two-tickets-to-anywhere-acoustic",
           "title": "Two Tickets to Anywhere (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-two-tickets-to-anywhere-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/fs9jhg71t4cares7cinfa/daniel-kincaid-two-tickets-to-anywhere-acoustic-mp3.mp3?rlkey=3opi1aeo4sclkts0n9xskw9w5&raw=1",
           "artistId": "daniel-kincaid"
@@ -1609,8 +1609,8 @@
           "id": "daniel-kincaid-if-i-could-love-you-again",
           "title": "If I Could Love You Again",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-if-i-could-love-you-again-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-if-i-could-love-you-again-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/2ql4qup86bgc4u6eklmuu/daniel-kincaid-if-i-could-love-you-again-mp3.mp3?rlkey=p2fm0owphs9d677pdrsb5u5ba&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -1618,7 +1618,7 @@
           "id": "daniel-kincaid-if-i-could-love-you-again-acoustic",
           "title": "If I Could Love You Again (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-if-i-could-love-you-again-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/jmo6l2jfrqolpnl8gth2r/daniel-kincaid-if-i-could-love-you-again-acoustic-mp3.mp3?rlkey=bvidcpl1ng08kobp64r5fqqxg&raw=1",
           "artistId": "daniel-kincaid"
@@ -1627,8 +1627,8 @@
           "id": "daniel-kincaid-still-falling-for-you",
           "title": "Still Falling For You",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-still-falling-for-you-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-still-falling-for-you-cover(4).png",
           "audio": "https://www.dropbox.com/scl/fi/3c1oo9f6zjfxl0yraa1t4/daniel-kincaid-still-falling-for-you-mp3.mp3?rlkey=mrcc4qytm5r7v8ux8rxxgps7b&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -1636,7 +1636,7 @@
           "id": "daniel-kincaid-still-falling-for-you-acoustic",
           "title": "Still Falling For You (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-still-falling-for-you-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/311thg22xifv26fr5ig90/daniel-kincaid-still-falling-for-you-acoustic-mp3.mp3?rlkey=wigwtwksu5gaikiw6d7tpvb8q&raw=1",
           "artistId": "daniel-kincaid"
@@ -1717,8 +1717,8 @@
           "id": "daniel-kincaid-good-night-good-luck-goodbye-2",
           "title": "Good Night, Good Luck, Goodbye",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover(3).png",
           "audio": "https://www.dropbox.com/scl/fi/qhzbpxztcd9dbrauk2yc6/daniel-kincaid-good-luck-goodbye-acoustic-MP3.mp3?rlkey=0gp19ccrds2ng26pwdj9t1cc9&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -2240,7 +2240,7 @@
           "title": "My Baby Knows My Order",
           "artist": "Cheap Silver",
           "album": "Bad Luck & Bright Lights",
-          "cover": "",
+          "cover": "https://raw.githubusercontent.com/SteveP999/cheap-silver/main/images/covers/coffee,-supper,-and-a-blue-apron-2.png",
           "audio": "https://www.dropbox.com/scl/fi/vu63yfpkh59vr24z5fx8i/cheap-silver-my-baby-knows-my-order-MP3-mastered.mp3?rlkey=cqmccauli4av1q6qq0j05mdzy&st=zj4rqghg&raw=1",
           "artistId": "cheap-silver"
         },
@@ -2249,7 +2249,7 @@
           "title": "One More Slow Dance",
           "artist": "Cheap Silver",
           "album": "Bad Luck & Bright Lights",
-          "cover": "",
+          "cover": "https://raw.githubusercontent.com/SteveP999/cheap-silver/main/images/covers/amber-glints-on-an-empty-dance-floor-3.png",
           "audio": "https://www.dropbox.com/scl/fi/p3x05a19qagty4o53o3tf/cheap-silver-one-more-slow-dance-WAV-mastered.mp3?rlkey=efijin11cb17e293t7174a2cm&st=viqs8j5x&raw=1",
           "artistId": "cheap-silver"
         },
@@ -2354,10 +2354,10 @@
         },
         {
           "id": "daniel-kincaid-never-say-forever-acoustic",
-          "title": "Never Say Forever (Acoustic)",
+          "title": "Never Say Forever",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/1liztvoz3afta1e2hyv39/daniel-kincaid-never-say-forever-acoustic-MP3-mastered.mp3?rlkey=z3fb98az2rwlu03kn8ajojmfa&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -2390,7 +2390,7 @@
         },
         {
           "id": "rio-valencia-adi-s-amiga",
-          "title": "AdiÃ³s, Amiga",
+          "title": "Adiós, Amiga",
           "artist": "Rio Valencia",
           "album": "Midnight Line",
           "cover": "https://raw.githubusercontent.com/SteveP999/rio-valencia/main/images/covers/rio-valencia-adi-s-amiga-cover.png",
@@ -2465,7 +2465,7 @@
           "title": "Already Gone",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-already-gone.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-already-gone.png",
           "audio": "https://www.dropbox.com/scl/fi/bo04butj3gsbfcqpo8y3g/Twyla-Tate-Already-Gone-H01A-1920s-Torch-Blues-Daniel-Kincaid-MP3-mastered.mp3?rlkey=iodhm3o6rgqwkccb7m33ly6qr&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2483,7 +2483,7 @@
           "title": "Anywhere But Here",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-â-anywhere-but-here-11.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-—-anywhere-but-here-11.png",
           "audio": "https://www.dropbox.com/scl/fi/xu9cmu1qqg1dntst10twh/Twyla-Tate-Anywhere-But-Here-H02-A-mastered.mp3?rlkey=tifhzd2e01g95qt4c2l2otgru&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2510,7 +2510,7 @@
           "title": "Don't Cost Nothin'",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-antique-gold-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-antique-gold-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/ekwlt8dr0hlbp746qghmr/Twyla-Tate-Don-t-Cost-Nothin-H01-A-mastered.mp3?rlkey=yh8ma43v3xya4gpixf1tbjh8h&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2519,7 +2519,7 @@
           "title": "Don't Need Permission",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-don't-need-permission.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-don't-need-permission.png",
           "audio": "https://www.dropbox.com/scl/fi/1p2jqeog61s1e6l9d48h3/Twyla-Tate-Don-t-Need-Permission-H01-B-mastered.mp3?rlkey=exl0gnabuqakz5ttp0s8i54bg&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2699,7 +2699,7 @@
           "title": "Right Where I Belong",
           "artist": "Twyla Tate",
           "album": "After Hours - The HTR Songbook, Vol. 1",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-right-where-i-belong-1.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-right-where-i-belong-1.png",
           "audio": "https://www.dropbox.com/scl/fi/cggz71tzhqi4cq1gbysx8/Twyla-Tate-Right-Where-I-Belong-H05-A-mastered.mp3?rlkey=vm7o2lsq1sz7xc7rvfwtrz12k&raw=1",
           "artistId": "twyla-tate"
         },
@@ -2807,7 +2807,7 @@
           "title": "Why Do I Care",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twylaâs-vintage-swing-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla’s-vintage-swing-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/sfj1ha113osa3qpyxa76y/Twyla-Tate-Why-Do-I-Care-H02-A-mastered.mp3?rlkey=oj3bcs8wkxp7co7mrz232u6u2&raw=1",
           "artistId": "twyla-tate"
         },
@@ -3076,7 +3076,7 @@
           "id": "daniel-kincaid-i-freeze",
           "title": "I Freeze",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
+          "album": "All of It",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-freeze-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/9yvwto17rwdgvk10owseh/daniel-kincaid-i-freeze-MP3-mastered.mp3?rlkey=n0w73rsvsqq2d0o6554353vd2&raw=1",
           "artistId": "daniel-kincaid"
@@ -3085,7 +3085,7 @@
           "id": "daniel-kincaid-i-freeze-acoustic",
           "title": "I Freeze (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-freeze-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/zpqgivgood1pc2mcxmqxk/daniel-kincaid-i-freeze-acoustic-MP3-mastered.mp3?rlkey=ytnhiju7kp26bvqwa6kr6tfw8&raw=1",
           "artistId": "daniel-kincaid"
@@ -3230,7 +3230,7 @@
           "title": "Bad Luck & Bright Lights",
           "artist": "Cheap Silver",
           "album": "Bad Luck & Bright Lights",
-          "cover": "https://raw.githubusercontent.com/SteveP999/cheap-silver/main/images/covers/cheap-silver-bad-luck-bright-lights-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/cheap-silver/main/images/covers/bad-luck-&-bright-lights-1.png",
           "audio": "https://www.dropbox.com/scl/fi/lo7u2sfp0hhc4basp07lr/cheap-silver-bad-luck-and-bright-lights-MP3-mastered.mp3?rlkey=bdydg6ahz508akcs11yxlzgk1&st=w74pqnfr&raw=1",
           "artistId": "cheap-silver"
         },
@@ -3302,7 +3302,7 @@
           "title": "Don't Give Up",
           "artist": "Faint Fever",
           "album": "What It Cost",
-          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/faint-fever-don-t-give-up-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/mirrored-glances-behind-rain-streaked-glass-(3).png",
           "audio": "https://www.dropbox.com/scl/fi/hh9g8b3sunmmyo6o1shpq/faint-fever-dont-give-up-MP3-he-Chorus-mastered.mp3?rlkey=17tzucg8zynlj2k384w052huf&st=9528mzir&raw=1",
           "artistId": "faint-fever"
         },
@@ -3311,7 +3311,7 @@
           "title": "Final Take",
           "artist": "PULSE7",
           "album": "Endless Echo",
-          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-final-take-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-final-take-cover-corrected-(1).png",
           "audio": "https://www.dropbox.com/scl/fi/nlef7sm1zki0azie7iw94/pulse7-final-take-MP3-BrokenBeat-Ver3-mastered.mp3?rlkey=tolhc00xtb3ctm1mu4ev4ovla&st=cuy8al56&raw=1",
           "artistId": "pulse7"
         },
@@ -4456,7 +4456,7 @@
           "title": "Wildflower",
           "artist": "Avery Ivey",
           "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-wildflower-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/golden-hour-wildflower-album-cover-2.png",
           "audio": "https://www.dropbox.com/scl/fi/4cv8cbapu5lsqirgy4qen/Avery-Ivey-Wildflower-Mastered-MP3.mp3?rlkey=wskilk8augraewdddd7p9hhby&raw=1",
           "artistId": "avery-ivey"
         },
@@ -4827,10 +4827,10 @@
         },
         {
           "id": "already_gone_acoustic",
-          "title": "Already Gone (Acoustic)",
+          "title": "Already Gone",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-already-gone-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-already-gone-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/dmqu2pxxj7obdyeeporp5/Already-Gone-Acoustic-Mastered-MP3.mp3?rlkey=cnrkn2gcbn6j37adjx50hd6zy&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -4838,17 +4838,17 @@
           "id": "every_little_maybe_acoustic",
           "title": "Every Little Maybe (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-every-little-maybe-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/nd9rduu6whs4e1ux405xe/Every-Little-Maybe-Guitar-and-Vocals-Mastered-MP3.mp3?rlkey=0gjwex7bq2s3ueej92z54efq4&raw=1",
           "artistId": "daniel-kincaid"
         },
         {
           "id": "i_was_a_song_acoustic",
-          "title": "I Was a Song (Acoustic)",
+          "title": "I Was a Song",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-was-a-song-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-was-a-song-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/l16w4fgdxjj8bte180num/daniel-kincaid-i-was-a-song-acoustic-MP3-updated-mastered.mp3?rlkey=0h1x78e6nm2inkkoe2bj25ucq&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -4856,17 +4856,17 @@
           "id": "just_this_once_acoustic",
           "title": "Just This Once (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-just-this-once-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/dmp9xepktkg5lcozhipnl/Just-This-Once-Acoustic-Mastered-MP3.wav?rlkey=i188wzibt9uyzvjfuwa4bh4cp&raw=1",
           "artistId": "daniel-kincaid"
         },
         {
           "id": "running_out_of_reasons_acoustic",
-          "title": "Running Out of Reasons (Acoustic)",
+          "title": "Running Out of Reasons",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-running-out-of-reasons-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-running-out-of-reasons-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/wxb9d60j46233617z9np0/Running-Out-of-Reasons-STRIPPED-Mastered-MP3-v02.mp3?rlkey=4rfrumm5rsnfncbe7ft9p6j8k&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -4883,7 +4883,7 @@
           "id": "daniel-kincaid-if-i-could-love-you-again-acoustic",
           "title": "If I Could Love You Again (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-if-i-could-love-you-again-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/jmo6l2jfrqolpnl8gth2r/daniel-kincaid-if-i-could-love-you-again-acoustic-mp3.mp3?rlkey=bvidcpl1ng08kobp64r5fqqxg&raw=1",
           "artistId": "daniel-kincaid"
@@ -4892,7 +4892,7 @@
           "id": "daniel-kincaid-still-falling-for-you-acoustic",
           "title": "Still Falling For You (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-still-falling-for-you-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/311thg22xifv26fr5ig90/daniel-kincaid-still-falling-for-you-acoustic-mp3.mp3?rlkey=wigwtwksu5gaikiw6d7tpvb8q&raw=1",
           "artistId": "daniel-kincaid"
@@ -4901,7 +4901,7 @@
           "id": "daniel-kincaid-two-tickets-to-anywhere-acoustic",
           "title": "Two Tickets to Anywhere (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-two-tickets-to-anywhere-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/fs9jhg71t4cares7cinfa/daniel-kincaid-two-tickets-to-anywhere-acoustic-mp3.mp3?rlkey=3opi1aeo4sclkts0n9xskw9w5&raw=1",
           "artistId": "daniel-kincaid"
@@ -4992,7 +4992,7 @@
           "title": "Already Gone",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-already-gone.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-already-gone.png",
           "audio": "https://www.dropbox.com/scl/fi/bo04butj3gsbfcqpo8y3g/Twyla-Tate-Already-Gone-H01A-1920s-Torch-Blues-Daniel-Kincaid-MP3-mastered.mp3?rlkey=iodhm3o6rgqwkccb7m33ly6qr&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5010,7 +5010,7 @@
           "title": "Anywhere But Here",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-â-anywhere-but-here-11.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate-—-anywhere-but-here-11.png",
           "audio": "https://www.dropbox.com/scl/fi/xu9cmu1qqg1dntst10twh/Twyla-Tate-Anywhere-But-Here-H02-A-mastered.mp3?rlkey=tifhzd2e01g95qt4c2l2otgru&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5037,7 +5037,7 @@
           "title": "Don't Cost Nothin'",
           "artist": "Twyla Tate",
           "album": "Good Times - The HTR Songbook, Vol. 2",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-antique-gold-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-antique-gold-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/ekwlt8dr0hlbp746qghmr/Twyla-Tate-Don-t-Cost-Nothin-H01-A-mastered.mp3?rlkey=yh8ma43v3xya4gpixf1tbjh8h&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5046,7 +5046,7 @@
           "title": "Don't Need Permission",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-don't-need-permission.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-don't-need-permission.png",
           "audio": "https://www.dropbox.com/scl/fi/1p2jqeog61s1e6l9d48h3/Twyla-Tate-Don-t-Need-Permission-H01-B-mastered.mp3?rlkey=exl0gnabuqakz5ttp0s8i54bg&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5226,7 +5226,7 @@
           "title": "Right Where I Belong",
           "artist": "Twyla Tate",
           "album": "After Hours - The HTR Songbook, Vol. 1",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tateâs-right-where-i-belong-1.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla-tate’s-right-where-i-belong-1.png",
           "audio": "https://www.dropbox.com/scl/fi/cggz71tzhqi4cq1gbysx8/Twyla-Tate-Right-Where-I-Belong-H05-A-mastered.mp3?rlkey=vm7o2lsq1sz7xc7rvfwtrz12k&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5334,7 +5334,7 @@
           "title": "Why Do I Care",
           "artist": "Twyla Tate",
           "album": "Goodbye - The HTR Songbook, Vol. 4",
-          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twylaâs-vintage-swing-album-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/twyla-tate/main/images/covers/twyla’s-vintage-swing-album-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/sfj1ha113osa3qpyxa76y/Twyla-Tate-Why-Do-I-Care-H02-A-mastered.mp3?rlkey=oj3bcs8wkxp7co7mrz232u6u2&raw=1",
           "artistId": "twyla-tate"
         },
@@ -5897,10 +5897,10 @@
         },
         {
           "id": "i_was_a_song_acoustic",
-          "title": "I Was a Song (Acoustic)",
+          "title": "I Was a Song",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-was-a-song-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-i-was-a-song-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/l16w4fgdxjj8bte180num/daniel-kincaid-i-was-a-song-acoustic-MP3-updated-mastered.mp3?rlkey=0h1x78e6nm2inkkoe2bj25ucq&raw=1",
           "artistId": "daniel-kincaid",
           "introClips": []
@@ -5909,7 +5909,7 @@
           "id": "just_this_once",
           "title": "Just This Once",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
+          "album": "All of It",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-just-this-once-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/xfwjj7nwovh6s7gf5oy50/Just-This-Once-Mastered-MP3.mp3?rlkey=1phk6fx0ulbdwr0qpa7zdzjd6&raw=1",
           "artistId": "daniel-kincaid",
@@ -5960,7 +5960,7 @@
           "title": "Wildflower",
           "artist": "Avery Ivey",
           "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-wildflower-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/golden-hour-wildflower-album-cover-2.png",
           "audio": "https://www.dropbox.com/scl/fi/4cv8cbapu5lsqirgy4qen/Avery-Ivey-Wildflower-Mastered-MP3.mp3?rlkey=wskilk8augraewdddd7p9hhby&raw=1",
           "artistId": "avery-ivey",
           "introClips": []
@@ -5970,7 +5970,7 @@
           "title": "Always the Almost",
           "artist": "Avery Ivey",
           "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-always-the-almost-cover-country.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/wistful-bridesmaid-at-twilight.png",
           "audio": "https://www.dropbox.com/scl/fi/wucmadfxsp7c4i46qp767/Avery-Ivey-Always-the-Almost-Country-Unreleased-MP3.mp3?rlkey=nwwa3bhbvhx2exwu5dzj0n9rd&raw=1",
           "artistId": "avery-ivey",
           "introClips": []
@@ -6083,7 +6083,7 @@
           "title": "No Rules Tonight",
           "artist": "Night Shift",
           "album": "No Rules Tonight",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-no-rules-tonight-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift_-no-rules-tonight-(6).png",
           "audio": "https://www.dropbox.com/scl/fi/y095y6udugo5czzvwjk9a/night-shift-no-rules-tonight-mp3.mp3?rlkey=jf20t7501lnj4e3ywn1do39ko&raw=1",
           "artistId": "night-shift"
         },
@@ -6101,7 +6101,7 @@
           "title": "Housefire",
           "artist": "Night Shift",
           "album": "No Rules Tonight",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-housefire-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/housefire_-night-shift-brigade.png",
           "audio": "https://www.dropbox.com/scl/fi/begi3v87qfg2qdotlfw9c/night-shift-housefire-mp3.mp3?rlkey=u9p4rmbuzqcmtfy3moa821co3&raw=1",
           "artistId": "night-shift"
         },
@@ -6110,7 +6110,7 @@
           "title": "Turn Me Up",
           "artist": "Night Shift",
           "album": "No Rules Tonight",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-turn-me-up-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift_-turn-me-up.png",
           "audio": "https://www.dropbox.com/scl/fi/ncplflnsdo9cp4o5ldgn3/night-shift-turn-me-up-mp3.mp3?rlkey=1w1zljwrr2y901ti1unhppdnw&raw=1",
           "artistId": "night-shift"
         },
@@ -6119,7 +6119,7 @@
           "title": "We Don't Miss",
           "artist": "PULSE7",
           "album": "Endless Echo",
-          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-we-dont-miss-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-we-dont-miss-cover-(1).png",
           "audio": "https://www.dropbox.com/scl/fi/ebabtss62r3ykf9p2f7s2/We-Don-t-Miss-Mastered-MP3.mp3?rlkey=b0vf9u40fw7guqel1c1ztu460&raw=1",
           "artistId": "pulse7"
         },
@@ -6512,7 +6512,7 @@
         },
         {
           "id": "rio-valencia-adi-s-amiga",
-          "title": "AdiÃ³s, Amiga",
+          "title": "Adiós, Amiga",
           "artist": "Rio Valencia",
           "album": "Midnight Line",
           "cover": "https://raw.githubusercontent.com/SteveP999/rio-valencia/main/images/covers/rio-valencia-adi-s-amiga-cover.png",
@@ -6524,7 +6524,7 @@
           "title": "Locked in the Lights",
           "artist": "PULSE7",
           "album": "Endless Echo",
-          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-signal-locked-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-locked-in-the-lights-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/49isq5ehrm5fxftjgbbdt/PULSE7-Signal-Locked-Mastered-MP3.mp3?rlkey=ewxlecqcld0za18lgj3e4nylb&raw=1",
           "artistId": "pulse7"
         }
@@ -7411,8 +7411,8 @@
           "id": "every_little_maybe",
           "title": "Every Little Maybe",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-every-little-maybe-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-every-little-maybe-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/yqazu7n0kmft3lwjbl7u9/Daniel-Kincaid-Every-Little-Maybe-Album-Cut-Mastered-MP3.mp3?rlkey=d5wm2e19jp90fvh8jb3x1idv0&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -7429,7 +7429,7 @@
           "id": "just_this_once",
           "title": "Just This Once",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
+          "album": "All of It",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-just-this-once-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/xfwjj7nwovh6s7gf5oy50/Just-This-Once-Mastered-MP3.mp3?rlkey=1phk6fx0ulbdwr0qpa7zdzjd6&raw=1",
           "artistId": "daniel-kincaid"
@@ -7475,7 +7475,7 @@
           "title": "Lookin' OK",
           "artist": "Avery Ivey",
           "album": "Wildflower Soundtrack",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-lookin-okay-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/vintage-“lookin’-okay”-album-cover-3.png",
           "audio": "https://www.dropbox.com/scl/fi/g86945p26fyhdxac26g6w/Lookin-OK-Soft-Place-to-Fall-Version-Mastered-MP3.mp3?rlkey=7ijsuwcy5r2leswcobsc34ja4&raw=1",
           "artistId": "avery-ivey"
         },
@@ -7528,8 +7528,8 @@
           "id": "daniel-kincaid-good-night-good-luck-goodbye-2",
           "title": "Good Night, Good Luck, Goodbye",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-good-night-good-luck-goodbye-cover(3).png",
           "audio": "https://www.dropbox.com/scl/fi/qhzbpxztcd9dbrauk2yc6/daniel-kincaid-good-luck-goodbye-acoustic-MP3.mp3?rlkey=0gp19ccrds2ng26pwdj9t1cc9&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -7537,8 +7537,8 @@
           "id": "daniel-kincaid-if-i-could-love-you-again",
           "title": "If I Could Love You Again",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-if-i-could-love-you-again-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-if-i-could-love-you-again-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/2ql4qup86bgc4u6eklmuu/daniel-kincaid-if-i-could-love-you-again-mp3.mp3?rlkey=p2fm0owphs9d677pdrsb5u5ba&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -7546,8 +7546,8 @@
           "id": "daniel-kincaid-still-falling-for-you",
           "title": "Still Falling For You",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-still-falling-for-you-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-still-falling-for-you-cover(4).png",
           "audio": "https://www.dropbox.com/scl/fi/3c1oo9f6zjfxl0yraa1t4/daniel-kincaid-still-falling-for-you-mp3.mp3?rlkey=mrcc4qytm5r7v8ux8rxxgps7b&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -7555,7 +7555,7 @@
           "id": "daniel-kincaid-two-tickets-to-anywhere-acoustic",
           "title": "Two Tickets to Anywhere (Acoustic)",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
+          "album": "Running Out of Reasons",
           "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-two-tickets-to-anywhere-acoustic-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/fs9jhg71t4cares7cinfa/daniel-kincaid-two-tickets-to-anywhere-acoustic-mp3.mp3?rlkey=3opi1aeo4sclkts0n9xskw9w5&raw=1",
           "artistId": "daniel-kincaid"
@@ -7609,17 +7609,17 @@
           "id": "daniel-kincaid-two-tickets-to-anywhere",
           "title": "Two Tickets To Anywhere",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-two-tickets-to-anywhere-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-two-tickets-to-anywhere-cover(4).png",
           "audio": "https://www.dropbox.com/scl/fi/q9psdn077iar1wqr9c7vh/daniel-kincaid-two-tickets-to-anywere-studio-mp3.mp3?rlkey=roqzl8qzizmvoypnb9pna9uu8&raw=1",
           "artistId": "daniel-kincaid"
         },
         {
           "id": "daniel-kincaid-never-say-forever-acoustic",
-          "title": "Never Say Forever (Acoustic)",
+          "title": "Never Say Forever",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/1liztvoz3afta1e2hyv39/daniel-kincaid-never-say-forever-acoustic-MP3-mastered.mp3?rlkey=z3fb98az2rwlu03kn8ajojmfa&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -7723,7 +7723,7 @@
           "title": "Burn It Down",
           "artist": "Avery Ivey",
           "album": "Somewhere in the Middle",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-somewhere-in-the-middle/avery-ivey-burn-it-down-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-burn-it-down-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/88z4a3jtfmx4c3f7rv5rr/Avery-Ivey-Burn-it-Down-Master-mp3-1.mp3?rlkey=ojbbd704yy2tvuk4cvd9lm3fp&raw=1",
           "artistId": "avery-ivey"
         },
@@ -7819,10 +7819,10 @@
         },
         {
           "id": "daniel-kincaid-never-say-forever-acoustic",
-          "title": "Never Say Forever (Acoustic)",
+          "title": "Never Say Forever",
           "artist": "Daniel Kincaid",
-          "album": "Running Out of Reasons Acoustic",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-acoustic-cover.png",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-never-say-forever-cover(1).png",
           "audio": "https://www.dropbox.com/scl/fi/1liztvoz3afta1e2hyv39/daniel-kincaid-never-say-forever-acoustic-MP3-mastered.mp3?rlkey=z3fb98az2rwlu03kn8ajojmfa&raw=1",
           "artistId": "daniel-kincaid"
         },
@@ -7966,7 +7966,7 @@
           "title": "Don't Give Up",
           "artist": "Faint Fever",
           "album": "What It Cost",
-          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/faint-fever-don-t-give-up-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/faint-fever/main/images/covers/mirrored-glances-behind-rain-streaked-glass-(3).png",
           "audio": "https://www.dropbox.com/scl/fi/hh9g8b3sunmmyo6o1shpq/faint-fever-dont-give-up-MP3-he-Chorus-mastered.mp3?rlkey=17tzucg8zynlj2k384w052huf&st=9528mzir&raw=1",
           "artistId": "faint-fever"
         },
@@ -7993,7 +7993,7 @@
           "title": "Final Take",
           "artist": "PULSE7",
           "album": "Endless Echo",
-          "cover": "https://raw.githubusercontent.com/SteveP999/pulse7/main/images/covers/pulse7-final-take-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/PULSE7/main/images/covers/pulse7-final-take-cover-corrected-(1).png",
           "audio": "https://www.dropbox.com/scl/fi/nlef7sm1zki0azie7iw94/pulse7-final-take-MP3-BrokenBeat-Ver3-mastered.mp3?rlkey=tolhc00xtb3ctm1mu4ev4ovla&st=cuy8al56&raw=1",
           "artistId": "pulse7"
         },
@@ -8043,7 +8043,7 @@
           "title": "Wildflower",
           "artist": "Avery Ivey",
           "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-wildflower-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/golden-hour-wildflower-album-cover-2.png",
           "audio": "https://www.dropbox.com/scl/fi/4cv8cbapu5lsqirgy4qen/Avery-Ivey-Wildflower-Mastered-MP3.mp3?rlkey=wskilk8augraewdddd7p9hhby&raw=1",
           "artistId": "avery-ivey",
           "introAudio": "https://www.dropbox.com/scl/fi/9d5xw45pxxr7wxdqytv38/2026-05-18-intro-01-avery-ivey.mp3?rlkey=wjumtiuniggw57xvlxq9mc8li&raw=1",
