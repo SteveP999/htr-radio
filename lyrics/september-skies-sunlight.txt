@@ -1,57 +1,51 @@
-0:16	[Verse 1 - instrumental]
-0:32	To start again
-0:34	First purge the pain
-0:36	Clear blocks around the heart
-0:41	Life begins
-0:42	Purely open and free
-0:45	Rivers in rhythm
-0:48	[Pre-Chorus - instrumental]
-0:50	Love ebbing and flowing
-0:52	Looking up and out
-0:53	It’s what it’s all about
-0:54	Surrender, surrender
-0:55	Trust and remember
-0:57	[Chorus - instrumental]
-0:59	Rewire the brain
-1:01	Rewire the brain
-1:02	Start again tonight
-1:04	No more black or white
-1:14	Sunlight all day
-1:31	Sunlight all day
-1:35	[Verse 2 - instrumental]
-1:39	The process of growth
-1:44	The price to pay
-1:46	Hands open wide
-1:47	Let the old fall away
-1:49	No more holding tight
-1:51	No more fear in the frame
-1:54	I can step through clean
-1:56	And I can say my name
-1:57	[Pre-Chorus - instrumental]
-1:58	Love ebbing and flowing
-2:00	Looking up and out
-2:01	It’s what it’s all about
-2:04	Surrender, surrender
-2:05	Trust and remember
-2:06	[Chorus - instrumental]
-2:07	Rewire the brain
-2:08	Rewire the brain
-2:09	Start again tonight
-2:11	No more black or white
-2:13	Sunlight all day
-2:21	Sunlight all day
-2:22	[Bridge - instrumental]
-2:24	If I bend, I don’t break
-2:26	If I break, I return
-2:30	Every scar is a map
-2:32	Every lesson I learn
-2:39	Open hands, open mind
-2:44	Open heart, open sky
-2:45	[Final Chorus - instrumental]
-2:46	Rewire the brain
-2:47	Rewire the brain
-2:49	Start again tonight
-2:50	No more black or white
-2:52	Sunlight all day
-2:53	Sunlight all day
-2:55	Rewire the brain
+0:00	[Start]
+0:24.3	To start again
+0:28	First purge the pain
+0:32.3	Clear blocks around the heart
+0:37	Life begins
+0:40.7	Purely open and free
+0:45.5	Rivers in rhythm
+0:50.3	Love ebbing and flowing
+0:52.5	Looking up and out
+0:54.3	It’s what it’s all about
+0:58.5	Surrender, surrender
+1:02.1	Trust and remember
+1:06	Rewire the brain
+1:10	Rewire the brain
+1:14.3	Start again tonight
+1:18.2	No more black or white
+1:22.7	Sunlight all day
+1:30.9	Sunlight all day
+1:41.9	The process of growth
+1:44.1	The price to pay
+1:45.8	Hands open wide
+1:47.6	Let the old fall away
+1:50.1	No more holding tight
+1:51.8	No more fear in the frame
+1:53.8	I can step through clean
+1:55.7	And I can say my name
+1:58.1	Love ebbing and flowing
+2:00.4	Looking up and out
+2:04.3	It’s what it’s all about
+2:06.5	Surrender, surrender
+2:08.9	Trust and remember
+2:12.9	Rewire the brain
+2:16.8	Rewire the brain
+2:21.1	Start again tonight
+2:25.1	No more black or white
+2:29.3	Sunlight all day
+2:37.7	Sunlight all day
+2:47.1	If I bend, I don’t break
+2:51.1	If I break, I return
+2:55.3	Every scar is a map
+2:59.3	Every lesson I learn
+3:03.5	Open hands, open mind
+3:07.3	Open heart, open sky
+3:19.5	Rewire the brain
+3:23.5	Rewire the brain
+3:27.7	Start again tonight
+3:31.7	No more black or white
+3:35.9	Sunlight all day
+3:44.3	Sunlight all day
+3:52.8	Rewire the brain
+4:10	[End]

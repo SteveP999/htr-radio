@@ -877,15 +877,6 @@
           "artistId": "vincent-cole"
         },
         {
-          "id": "borrowed-whispers-still-falling-for-you",
-          "title": "Still Falling For You",
-          "artist": "Borrowed Whispers",
-          "album": "I Still Remember",
-          "cover": "https://raw.githubusercontent.com/SteveP999/borrowed-whispers/main/images/covers/borrowed-whispers-still-falling-for-you-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/o8s2z0p87bo8zgl47k0da/Borrowed-Whispers-Still-Falling-for-You-H-O-Version-KEEPER.mp3?rlkey=wc4ww26y1yex5dj9g1bct8712&raw=1",
-          "artistId": "borrowed-whispers"
-        },
-        {
           "id": "ivey-wilder-main-character",
           "title": "Main Character",
           "artist": "Ivey Wilder",
@@ -1327,15 +1318,6 @@
           "artistId": "skyline-theory"
         },
         {
-          "id": "borrowed-whispers-if-i-could-love-you-again",
-          "title": "If I Could Love You Again",
-          "artist": "Borrowed Whispers",
-          "album": "I Still Remember",
-          "cover": "https://raw.githubusercontent.com/SteveP999/borrowed-whispers/main/images/covers/borrowed-whispers-if-i-could-love-you-again-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/r2ph0eaje07tqmz1kxbeo/borrowed-whispers-if-i-could-love-you-again-mp3.mp3?rlkey=9nmgyjhpmi6nor9d7ap31edj8&raw=1",
-          "artistId": "borrowed-whispers"
-        },
-        {
           "id": "september-skies-life-in-the-light",
           "title": "Life in the Light",
           "artist": "September Skies",
@@ -1469,15 +1451,6 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-bending-not-breaking-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/ro9nfodo63kytb5fs8q43/september-skies-bending-not-breaking-mp3.mp3?rlkey=6q0vpndzf7qzo8ym50486u798&raw=1",
           "artistId": "september-skies"
-        },
-        {
-          "id": "borrowed-whispers-two-tickets-to-anywhere",
-          "title": "Two Tickets to Anywhere",
-          "artist": "Borrowed Whispers",
-          "album": "I Still Remember",
-          "cover": "https://raw.githubusercontent.com/SteveP999/borrowed-whispers/main/images/covers/borrowed-whispers-two-tickets-to-anywhere-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/jt4q6r584hpndky1sv025/borrowed-whispers-two-tickets-to-anywhere-mp3.mp3?rlkey=xlpr07uuh3boipz7yxhi26jfv&raw=1",
-          "artistId": "borrowed-whispers"
         },
         {
           "id": "silent-oblivion-bubblegum",
@@ -2198,15 +2171,6 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Vincent-Cole/main/images/covers/vincent-cole-buy-the-moon-another-round-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/x8ds24yuu3bware1uogdg/Buy-the-Moon-Another-Round-MP3-mastered.mp3?rlkey=tji79kqyjdcik1re18o7thmiy&raw=1",
           "artistId": "vincent-cole"
-        },
-        {
-          "id": "western-fires-cassette-hearts",
-          "title": "Cassette Hearts",
-          "artist": "Western Fires",
-          "album": "",
-          "cover": "",
-          "audio": "https://www.dropbox.com/scl/fi/jiou3u6jcqp83s9xdior4/western-fires-cassette-hearts-mp3.mp3?rlkey=c17jx51485n082lok27kavr7j&raw=1",
-          "artistId": "western-fires"
         },
         {
           "id": "cheap-silver-i-m-a-fool",
@@ -7734,33 +7698,6 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-wildflower-acoustic-Cover.png",
           "audio": "https://www.dropbox.com/scl/fi/zbwykbmgjzx1ickgj7o2w/Wildflower-Acoustic-Mastered-MP3.mp3?rlkey=mwmukd8atrltjf08c7g7qaee9&raw=1",
           "artistId": "avery-ivey"
-        },
-        {
-          "id": "borrowed-whispers-if-i-could-love-you-again",
-          "title": "If I Could Love You Again",
-          "artist": "Borrowed Whispers",
-          "album": "I Still Remember",
-          "cover": "https://raw.githubusercontent.com/SteveP999/borrowed-whispers/main/images/covers/borrowed-whispers-if-i-could-love-you-again-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/r2ph0eaje07tqmz1kxbeo/borrowed-whispers-if-i-could-love-you-again-mp3.mp3?rlkey=9nmgyjhpmi6nor9d7ap31edj8&raw=1",
-          "artistId": "borrowed-whispers"
-        },
-        {
-          "id": "borrowed-whispers-still-falling-for-you",
-          "title": "Still Falling For You",
-          "artist": "Borrowed Whispers",
-          "album": "I Still Remember",
-          "cover": "https://raw.githubusercontent.com/SteveP999/borrowed-whispers/main/images/covers/borrowed-whispers-still-falling-for-you-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/o8s2z0p87bo8zgl47k0da/Borrowed-Whispers-Still-Falling-for-You-H-O-Version-KEEPER.mp3?rlkey=wc4ww26y1yex5dj9g1bct8712&raw=1",
-          "artistId": "borrowed-whispers"
-        },
-        {
-          "id": "borrowed-whispers-two-tickets-to-anywhere",
-          "title": "Two Tickets to Anywhere",
-          "artist": "Borrowed Whispers",
-          "album": "I Still Remember",
-          "cover": "https://raw.githubusercontent.com/SteveP999/borrowed-whispers/main/images/covers/borrowed-whispers-two-tickets-to-anywhere-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/jt4q6r584hpndky1sv025/borrowed-whispers-two-tickets-to-anywhere-mp3.mp3?rlkey=xlpr07uuh3boipz7yxhi26jfv&raw=1",
-          "artistId": "borrowed-whispers"
         },
         {
           "id": "daniel-kincaid-good-night-good-luck-goodbye-2",
