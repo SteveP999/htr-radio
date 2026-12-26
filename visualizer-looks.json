@@ -43,45 +43,5 @@
   "lyrics": true
  },
  "stations": {},
- "songs": {
-  "vincent-cole-fear-not": {
-   "vzAccent": "#7fb2ff",
-   "vzAccent2": "#26407f",
-   "vzBg": "#050914",
-   "vzPanel": "glass",
-   "vzArt": "square",
-   "vzSpec": "curve",
-   "vzBarPal": [
-    "#7fb2ff",
-    "#ffffff",
-    "#ff5a5a"
-   ],
-   "vzBars": 56,
-   "vzBounce": 60,
-   "vzCaps": true,
-   "vzBack": "night",
-   "vzBackAmt": 70,
-   "vzPart": "fireflies",
-   "vzPartPal": [
-    "#ffe58a",
-    "#d6ff8a"
-   ],
-   "vzDots": 30,
-   "vzPartSize": 100,
-   "vzPartSpeed": 100,
-   "vzPartFront": false,
-   "vzGlow": 8,
-   "vzRadius": 22,
-   "vzFloor": 0,
-   "vzSlot": "brand",
-   "vzProg": true,
-   "vzSung": 100,
-   "vzEnergy": 60,
-   "vzPart2": "none",
-   "vzTitleFont": "",
-   "font": "Bebas Neue",
-   "text": "#ffffff",
-   "upper": true
-  }
- }
+ "songs": {}
 }
