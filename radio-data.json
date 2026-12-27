@@ -3629,6 +3629,15 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-somebody-s-gonna-make-it-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
           "artistId": "northstar"
+        },
+        {
+          "id": "northstar-right-here-right-now",
+          "title": "Right Here, Right Now",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-right-here-right-now-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/97bzsn2u31mlpc6i8dhen/NorthStar-Right-Here-Right-Now-Humanized-Master.mp3?rlkey=m9t51rwnnu0eh1jmeyekpdmoy&raw=1",
+          "artistId": "northstar"
         }
       ]
     },
@@ -4578,15 +4587,6 @@
           "artistId": "brightons"
         },
         {
-          "id": "text_from_god",
-          "title": "Text from God",
-          "artist": "Avery Ivey",
-          "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-text-from-god-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/rbq49kx031ncycvcr12hh/Avery-Ivey-Text-from-God-Master-v14.mp3?rlkey=je3m4idfyavkobyfqdr3jkfsp&raw=1",
-          "artistId": "avery-ivey"
-        },
-        {
           "id": "skyline-theory-stay-in-the-sound",
           "title": "Stay in the Sound",
           "artist": "Skyline Theory",
@@ -4665,24 +4665,6 @@
           "album": "Wildflower Soundtrack",
           "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-almost-loved-you-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/wgb0lxd9kr2gnr3po9dsw/Avery-Ivey-06-Almost-Loved-You-Mastered-MP3.mp3?rlkey=zrebaj4ocg6afabw5zqlkplks&raw=1",
-          "artistId": "avery-ivey"
-        },
-        {
-          "id": "tonight_it_belongs_to_me",
-          "title": "Tonight It Belongs to Me",
-          "artist": "Avery Ivey",
-          "album": "Wildflower Soundtrack",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-wildflower-soundtrack/avery-ivey-wildflower-soundtrack-tonight-it-belongs-to-me-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/9botip4crmlf4fve5pvru/Tonight-It-Belongs-To-Me-Mixed-MP3.mp3?rlkey=ienj7okdxns7dp6qhaksxzwpf&raw=1",
-          "artistId": "avery-ivey"
-        },
-        {
-          "id": "two_cups",
-          "title": "Two Cups",
-          "artist": "Avery Ivey",
-          "album": "A Soft Place to Fall...",
-          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-album-a-soft-place-to-fall/avery-ivey-two-cups-cover.png",
-          "audio": "https://www.dropbox.com/scl/fi/b160abr2kgvhn0ngswohf/Avery-Ivey-Two-Cups-Released-MP3.mp3?rlkey=tvq4lcxyf91sqac05jtsebm65&raw=1",
           "artistId": "avery-ivey"
         },
         {
@@ -4900,6 +4882,33 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/midnight-terrace-reverie-(1).png",
           "audio": "https://www.dropbox.com/scl/fi/fcfoz1cxjjv5s6458q8e9/NEW-Avery-Ivey-Me-and-the-Moon-Midnight-Guitar-Revised-Humanized-Master.mp3?rlkey=3oyqy9nrlq9mj7qsm3130meig&st=pw63fyhc&raw=1",
           "artistId": "avery-ivey"
+        },
+        {
+          "id": "northstar-this-is-our-time",
+          "title": "This is Our Time",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-this-is-our-time-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
+          "artistId": "northstar"
+        },
+        {
+          "id": "avery-ivey-sweet-lies",
+          "title": "Sweet Lies",
+          "artist": "Avery Ivey",
+          "album": "Out of Focus",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Avery-Ivey/main/images/covers/avery-ivey-sweet-lies-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/cx8mgy1stktvhoyayyyby/Avery-Ivey-Sweet-Lies-Humanized-Master.mp3?rlkey=iahll8jtqi9lfae297b7dj6f7&raw=1",
+          "artistId": "avery-ivey"
+        },
+        {
+          "id": "daniel-kincaid-give-or-take",
+          "title": "Give or Take",
+          "artist": "Daniel Kincaid",
+          "album": "All of It",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Daniel-Kincaid/main/images/covers/daniel-kincaid-give-or-take-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/sdk5jqmy99lxryl50z8ox/Daniel-Kincaid-Give-or-Take-V2-Acoustic-Wildcard-Humanized-Master.mp3?rlkey=kg8jdgccdy7nohn71yttnnwi9&raw=1",
+          "artistId": "daniel-kincaid"
         }
       ]
     },
@@ -5562,6 +5571,15 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/Vincent-Cole/main/images/covers/vincent-cole-i-could-get-used-to-here-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/8kxthdayziyqlksgwwu8e/vincent-cole-i-could-get-used-to-here-MP3-mastered.mp3?rlkey=btodgfrsjs776o3iui7muozsw&raw=1",
           "artistId": "vincent-cole"
+        },
+        {
+          "id": "diamondback-into-the-night",
+          "title": "Into the Night",
+          "artist": "Diamondback",
+          "album": "Diamondback",
+          "cover": "https://raw.githubusercontent.com/SteveP999/diamondback/main/images/covers/diamondback-into-the-night-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/kuebv8yfesfht9r1zq545/Diamondback-Into-the-Night-Humanized-Master.mp3?rlkey=ov2bnwoa631d965ev2jhufj2f&raw=1",
+          "artistId": "diamondback"
         }
       ]
     },
@@ -8125,6 +8143,15 @@
           "album": "Might as Well Be You",
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-this-is-our-time-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
+          "artistId": "northstar"
+        },
+        {
+          "id": "northstar-right-here-right-now",
+          "title": "Right Here, Right Now",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-right-here-right-now-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/97bzsn2u31mlpc6i8dhen/NorthStar-Right-Here-Right-Now-Humanized-Master.mp3?rlkey=m9t51rwnnu0eh1jmeyekpdmoy&raw=1",
           "artistId": "northstar"
         }
       ]
