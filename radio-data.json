@@ -3593,6 +3593,42 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/darrell-clayborn/main/images/covers/darrell-clayborn-you-used-to-like-that-about-me-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/in7wxlj4qv6d2pa2ibryk/darrell-clayborn-you-used-to-like-that-about-me-MP3-mastered.mp3?rlkey=3kk51c3opabpvein5l0ct1j35&raw=1",
           "artistId": "darrell-clayborn"
+        },
+        {
+          "id": "diamondback-into-the-night",
+          "title": "Into the Night",
+          "artist": "Diamondback",
+          "album": "Diamondback",
+          "cover": "https://raw.githubusercontent.com/SteveP999/diamondback/main/images/covers/diamondback-into-the-night-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/kuebv8yfesfht9r1zq545/Diamondback-Into-the-Night-Humanized-Master.mp3?rlkey=ov2bnwoa631d965ev2jhufj2f&raw=1",
+          "artistId": "diamondback"
+        },
+        {
+          "id": "diamondback-lie-to-me",
+          "title": "Lie To Me",
+          "artist": "Diamondback",
+          "album": "Diamondback",
+          "cover": "https://raw.githubusercontent.com/SteveP999/diamondback/main/images/covers/diamondback-lie-to-me-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/qhioz5yywrl40nhznlsfh/Diamondback-Lie-to-Me-Humanized-Master.mp3?rlkey=aypemr7436yhel37pgt0b8u13&raw=1",
+          "artistId": "diamondback"
+        },
+        {
+          "id": "northstar-this-is-our-time",
+          "title": "This is Our Time",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-this-is-our-time-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
+          "artistId": "northstar"
+        },
+        {
+          "id": "northstar-somebody-s-gonna-make-it",
+          "title": "Somebody's Gonna MAke It",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
+          "artistId": "northstar"
         }
       ]
     },
