@@ -43,5 +43,45 @@
   "lyrics": true
  },
  "stations": {},
- "songs": {}
+ "songs": {
+  "northstar-right-here-right-now": {
+   "vzAccent": "#ffb347",
+   "vzAccent2": "#ff5e3a",
+   "vzBg": "#0c0906",
+   "vzPanel": "neon",
+   "vzArt": "square",
+   "vzSpec": "vu",
+   "vzBarPal": [
+    "#ffb347",
+    "#ff5e3a"
+   ],
+   "vzBars": 56,
+   "vzBounce": 50,
+   "vzCaps": true,
+   "vzBack": "aurora",
+   "vzBackAmt": 70,
+   "vzPart": "notes",
+   "vzPartPal": [
+    "#ffb347",
+    "#ffe3b0"
+   ],
+   "vzDots": 22,
+   "vzPartSize": 100,
+   "vzPartSpeed": 100,
+   "vzPartFront": false,
+   "vzGlow": 10,
+   "vzRadius": 22,
+   "vzFloor": 40,
+   "vzSlot": "brand",
+   "vzProg": true,
+   "vzSung": 80,
+   "vzEnergy": 100,
+   "vzPart2": "stars",
+   "vzTitleFont": "",
+   "font": "Nixie One",
+   "text": "#fde13f",
+   "upper": false,
+   "bold": true
+  }
+ }
 }
