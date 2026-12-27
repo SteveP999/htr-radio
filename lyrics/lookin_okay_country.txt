@@ -1,59 +1,53 @@
-0:07	[Verse 1 - instrumental]
-0:15	Mirror whispers what it sees
-0:15	About all my broken little things
-0:21	I take a breath, my shoulders back
-0:21	Can’t let them see the cracks
-0:21	Makeup, coffee, one more day
-0:31	I practice what I’m going to say
-0:35	Hope nobody sees the the fake
-0:38	Maybe I can hide the ache
-0:39	[Pre-Chorus - instrumental]
-0:39	I’ve learned to hide the cracks so well
-0:46	Sometimes even I can’t tell
-0:47	[Chorus - instrumental]
-0:47	I’m gettin’ good at lookin’ okay
-0:47	Every day
-0:57	Dressed up nice, smile on my face
-0:59	Holdin’ everything in place
-0:59	If my mask slips
-0:59	They’ll see inside
-0:59	There’s nowhere left for me to hide
-1:12	I swear I’m fine, it’s what I say
-1:12	I’m gettin’ good at lookin’ okay
-1:18	[Verse 2 - instrumental]
-1:23	Same old lines, the same old jokes
-1:26	Laugh a little louder than most
-1:30	Keep my posture, keep it straight
-1:33	Try to look like I’m okay
-1:36	Phones are ringin’, people talk
-1:40	I just nod and let them walk
-1:43	Hope nobody sees the shake
-1:44	Maybe I can hide the ache
-1:44	[Pre-Chorus - instrumental]
-1:44	I’ve learned to hide the cracks so well
-1:54	Sometimes even I can’t tell
-1:55	[Chorus - instrumental]
-1:56	I’m gettin’ good at lookin’ okay
-2:04	Every day
-2:05	Dressed up nice, smile on my face
-2:05	Holdin’ everything in place
-2:14	If my mask slips
-2:14	They’ll see inside
-2:14	There’s nowhere left for me to hide
-2:21	I swear I’m fine, it’s what I say
-2:21	I’m gettin’ good at lookin’ okay
-2:32	[Bridge - instrumental]
-2:43	Sometimes late when no one’s there
-2:47	I just sit and start to stare
-2:49	At the girl I try to be
-2:58	And the one they never see
-2:58	[Final Chorus - instrumental]
-2:58	I’m gettin’ good at lookin’ okay
-3:07	Every day
-3:08	Dressed up nice, smile on my face
-3:08	Holdin’ everything in place
-3:08	If my mask slips
-3:08	They’ll see inside
-3:08	There’s nowhere left for me to hide
-3:22	I swear I’m fine, it’s what I say
-3:22	I’m gettin’ good at lookin’ okay
+0:00	[Start]
+0:14.9	Mirror whispers what it sees
+0:18.6	About all my broken little things
+0:22	I take a breath, my shoulders back
+0:26	Can’t let them see the cracks
+0:28.8	Makeup, coffee, one more day
+0:32.3	I practice what I’m going to say
+0:35.4	Hope nobody sees the the fake
+0:39.2	Maybe I can hide the ache
+0:43.9	I’ve learned to hide the cracks so well
+0:46.9	Sometimes even I can’t tell
+0:51.6	I’m gettin’ good at lookin’ okay
+0:56.2	Every day
+0:58.8	Dressed up nice, smile on my face
+1:03.1	Holdin’ everything in place
+1:06.2	If my mask slips
+1:08	They’ll see inside
+1:10	There’s nowhere left for me to hide
+1:13.1	I swear I’m fine, it’s what I say
+1:18.1	I’m gettin’ good at lookin’ okay
+1:24.1	Same old lines, the same old jokes
+1:27.1	Laugh a little louder than most
+1:30.3	Keep my posture, keep it straight
+1:34.1	Try to look like I’m okay
+1:37.4	Phones are ringin’, people talk
+1:40.8	I just nod and let them walk
+1:44.3	Hope nobody sees the shake
+1:47.7	Maybe I can hide the ache
+1:52.5	I’ve learned to hide the cracks so well
+1:55.2	Sometimes even I can’t tell
+2:00.1	I’m gettin’ good at lookin’ okay
+2:04.8	Every day
+2:07.3	Dressed up nice, smile on my face
+2:11.6	Holdin’ everything in place
+2:14.7	If my mask slips
+2:16.4	They’ll see inside
+2:18.4	There’s nowhere left for me to hide
+2:21.6	I swear I’m fine, it’s what I say
+2:26.7	I’m gettin’ good at lookin’ okay
+2:43.4	Sometimes late when no one’s there
+2:47.7	I just sit and start to stare
+2:50.1	At the girl I try to be
+2:58.7	And the one they never see
+3:02.5	I’m gettin’ good at lookin’ okay
+3:07.6	Every day
+3:10.3	Dressed up nice, smile on my face
+3:14.9	Holdin’ everything in place
+3:18.1	If my mask slips
+3:19.8	They’ll see inside
+3:21.9	There’s nowhere left for me to hide
+3:25.3	I swear I’m fine, it’s what I say
+3:34.5	I’m gettin’ good at lookin’ okay
+3:58.5	[End]

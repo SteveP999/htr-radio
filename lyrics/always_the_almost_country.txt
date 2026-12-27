@@ -1,48 +1,63 @@
-0:15.6	I’m the easy one to talk to
-0:18.8	Like it’s what I was born to do
-0:21.7	Late-night calls, you spill it all
-0:25.4	Like I’m the cushion for the fall
-0:28.9	I’m the perfect girl for someone
-0:32	But just not you tonight
-0:35.3	You hold my hand, then let it go
-0:38.2	Wrong place, wrong time, wrong life
-0:42.2	I know the dance, I know the song
-0:45.5	I just don’t know where I belong
-0:50.4	I’ve heard the vows so many times
-0:53.8	Sometimes they sound like borrowed lines
-0:57.4	But no one’s ever turned and said them to me
-1:03.8	I’ve caught the bouquet
-1:06.4	But it always slips away
-1:09.4	Like forever’s just no guarantee
-1:16	I smile that smile, Make a toast
-1:19.8	Once again -  Always the almost
-1:28.8	Always the Almost
-1:37	I zip the dress, I fix the veil
-1:38.8	Witness to the fairytale
-1:40.6	Same old songs, same slow dance
-1:42.2	Same old almost-romance
-1:43.8	They throw the rice, they raise a glass
-1:45.5	I watch forever walking past
-1:47.3	Smile, pretend, and play the friend
-1:49	This is how the story ends
-1:51.2	I know the dance, I know the song
-1:54.3	I just don’t know where I belong
-1:58.3	I know the words by heart
-2:00.1	But never hear my name
-2:01.6	I’m always in the picture
-2:03.9	But never in the frame
-2:05.4	Maybe I stop clapping
-2:07.7	When the band begins to play
-2:12.3	Maybe I stop dancing
-2:16.5	At somebody else’s day
-2:22.8	I’ve heard the vows so many times
-2:25.9	Sometimes they sound like borrowed lines
-2:29.7	But no one’s ever turned and said them to me
-2:36.1	Caught the bouquet
-2:38.7	But it always slips away
-2:41.7	Like forever’s just no guarantee
-2:48.4	I smile that smile, make a toast
-2:52.3	Once again - Always the almost
-3:01.4	Always the almost
-3:09.1	Always the almost…
-3:14.4	[End]
+0:00	[Start]
+0:22.1	I’m the easy one to talk to
+0:25.6	Like it’s what I was born to do
+0:29.3	Late-night calls, you spill it all
+0:32.7	Like I’m the cushion for the fall
+0:35.9	I’m the perfect girl for someone
+0:39.6	But just not you tonight
+0:42.8	You hold my hand, then let it go
+0:46	Wrong place, wrong time, wrong life
+0:50.9	I know the dance, I know the song
+0:54.5	I just don’t know where I belong
+1:03.4	I’ve heard the vows so many times
+1:06.4	Sometimes they sound like borrowed lines
+1:10.1	But no one’s ever turned and said them to me
+1:16	I’ve caught the bouquet
+1:19.2	But it always slips away
+1:22.7	Like forever’s just no guarantee
+1:30.3	I smile that smile
+1:32.2	Make a toast
+1:34.1	Once again…
+1:36.6	Always the almost
+1:44.5	I zip the dress, I fix the veil
+1:47.7	Witness to the fairytale
+1:51.1	Same old songs, same slow dance
+1:54.7	Same old almost-romance
+1:57.6	They throw the rice, they raise a glass
+2:01.2	I watch forever walking past
+2:04.6	Smile, pretend, and play the friend
+2:08.1	This is how the story ends
+2:12.8	I know the dance, I know the song
+2:16.1	I just don’t know where I belong
+2:24.7	I’ve heard the vows so many times
+2:28.2	Sometimes they sound like borrowed lines
+2:31.9	But no one’s ever turned and said them to me
+2:37.7	I’ve caught the bouquet
+2:40.8	But it always slips away
+2:44.3	Like forever’s just no guarantee
+2:52	I smile that smile
+2:54.2	Make a toast
+2:55.7	Once again…
+2:58.3	Always the almost
+3:06	I know the words by heart
+3:09.3	But never hear my name
+3:12.8	I’m always in the picture
+3:16.4	But never in the frame
+3:19.4	Standing next to forever
+3:22.6	Watching it fade away
+3:26.1	Maybe I stop clapping
+3:29.5	When the band begins to play
+3:32.9	Maybe I stop dancing
+3:37.6	At somebody else’s day
+3:46.3	I’ve heard the vows so many times
+3:49.9	Sometimes they sound like borrowed lines
+3:53.6	But no one’s ever turned and said them to me
+3:59.6	I’ve caught the bouquet
+4:02.5	But it always slips away
+4:06.1	Like forever’s just no guarantee
+4:13.7	I smile that smile
+4:17.3	Make a toast
+4:20.4	Once again…
+4:27.7	Always the almost
+4:43	Always the almost…
+5:43.8	[End]
