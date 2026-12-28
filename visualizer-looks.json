@@ -35,6 +35,46 @@
    "font": "Bebas Neue",
    "text": "#ffffff",
    "upper": true
+  },
+  "diamondback": {
+   "vzAccent": "#e0863a",
+   "vzAccent2": "#8a3b12",
+   "vzBg": "#120b07",
+   "vzPanel": "glass",
+   "vzArt": "square",
+   "vzSpec": "bars",
+   "vzBarPal": [
+    "#633d2f",
+    "#e0863a",
+    "#b3401d"
+   ],
+   "vzBars": 48,
+   "vzBounce": 60,
+   "vzCaps": true,
+   "vzBack": "night",
+   "vzBackAmt": 70,
+   "vzPart": "rain",
+   "vzPartPal": [
+    "#ffcf6b",
+    "#90857f"
+   ],
+   "vzDots": 60,
+   "vzPartSize": 100,
+   "vzPartSpeed": 100,
+   "vzPartFront": false,
+   "vzGlow": 6,
+   "vzRadius": 8,
+   "vzFloor": 20,
+   "vzSlot": "brand",
+   "vzProg": true,
+   "vzSung": 85,
+   "vzEnergy": 100,
+   "vzPart2": "embers",
+   "vzTitleFont": "",
+   "font": "League Spartan",
+   "text": "#fecd5f",
+   "upper": true,
+   "bold": false
   }
  },
  "albums": {},
