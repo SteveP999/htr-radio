@@ -1,34 +1,44 @@
 0:00	[Start]
-0:19.5	There's a girl with the windows down
-0:23.5	Driving out of a quiet town
-0:27.4	She couldn't tell you where she's going
-0:31	Only that she's gone
-0:35.7	There's a boy in a crowded room
-0:39.8	Everybody's leaving soon
-0:43.1	He's got one more song to say hello
-0:47.1	Or spend another night alone
-0:52.3	Everybody's out here
-0:56.2	Everybody's one step from something
-1:02.9	Scared it won't come
-1:06.9	And scared that it might
-1:27.1	Friday night, the lights come on
-1:31.1	Same old street, same old songs
-1:35.3	Everybody looking for a reason
-1:38.8	To not go home
-1:44	Everybody's out here
+0:19.1	There's a girl with the windows down
+0:23.1	Driving out of a quiet town
+0:27	She couldn't tell you where she's going
+0:30.7	Only that she's gone
+0:35.5	There's a boy in a crowded room
+0:39.7	Everybody's leaving soon
+0:42.4	He's got one more song to say hello
+0:46.5	Or spend another night alone
+0:52.2	Everybody's out here
+0:54.8	[gap]
+0:56.3	Everybody's one step from something
+1:02.3	Scared it won't come
+1:06.5	And scared that it might
+1:12	[gap]
+1:26.7	Friday night
+1:27.7	The lights come on
+1:30.6	Same old street
+1:32.1	Same old songs
+1:35.1	Everybody looking for a reason
+1:39	To not go home
+1:43.6	Everybody's out here
+1:46.1	[gap]
 1:47.6	Everybody's one step from something
-1:54.2	Scared it won't come
-1:58	And scared that it might
-2:18.5	Somebody's gonna make it
-2:22.3	Might as well be you
-2:26.5	Somebody's gonna be too dumb to quit
-2:29.8	And see it all the way through
-2:36.8	Somebody's gonna make it
-2:40.9	Why not you
-2:45	Somebody's gonna be standing there
-2:48.6	The night it all comes true
-3:09.7	Somebody's gonna make it
-3:13.7	Might as well be you
-3:17.9	Somebody's gonna be too dumb to quit
-3:21.2	And see it all the way through
+1:53.6	Scared it won't come
+1:57.5	And scared that it might
+2:05.5	[gap]
+2:18	Somebody's gonna make it
+2:21.6	Might as well be you
+2:24.2	[gap]
+2:25.9	Somebody's gonna be too dumb to quit
+2:29	And see it all the way through
+2:35	[gap]
+2:36.5	Somebody's gonna make it
+2:40.8	Why not you
+2:44.4	Somebody's gonna be standing there
+2:48	The night it all comes true
+3:01.1	[gap]
+3:09.3	Somebody's gonna make it
+3:13.2	Might as well be you
+3:17.2	Somebody's gonna be too dumb to quit
+3:20.4	And see it all the way through
+3:34.5	[gap]
 3:48	[End]

@@ -1,45 +1,68 @@
 0:00	[Start]
-0:18.4	Had it all planned out
-0:21.7	Gonna do it someday
-0:26.3	When the money's right, when things slow down
-0:29.1	When somebody says okay
-0:34.7	And the years went by so easy
-0:37.6	Nobody even heard them go
-0:42.9	You look up and you're still waiting
-0:45.7	On what, you don't even know
-0:53.2	Nobody's gonna call your name
-0:57.1	Nobody's gonna tell you when
-1:01.4	Standing at the starting line
-1:04.5	Waiting on a go from them
-1:10.3	What if it's too late
-1:13.9	What if it isn't
-1:17.9	What if we're not ready
-1:22.2	What if someday
-1:47.1	One of us is starting over
-1:51	One of us is falling hard
-1:55.1	One of us is scared to death
-1:57.8	And that's a pretty good place to start
-2:03.7	What if it's too late
-2:08	What if it isn't
-2:11.8	What if we're not ready
-2:16	What if someday
-2:20.5	What if someday
-2:24.2	What if someday
-2:28.5	Is todaaaaay
-2:36.9	This is our time
-2:40.8	This is our time
-2:44.8	We waited long enough, we stood in line
-2:53.3	This is our time
-2:55.9	Not tomorrow, not some other life
-3:01.4	This is our time
-3:10	This is our time
-3:13.9	This is our time
-3:18.1	Every one of us who nearly changed our mind
-3:26.3	This is our time
-3:28.9	Sing it till they hear it on the other side
-3:34.5	This is our time
-3:44.1	Someday is today
-3:54.4	This is our time
-4:00.8	Someday is today
-4:11	This is our time
+0:17.7	Had it all planned out
+0:21.3	Gonna do it someday
+0:25.6	When the money's right
+0:27	When things slow down
+0:28.4	When somebody says okay
+0:32.2	[gap]
+0:34	And the years went by so easy
+0:37.1	Nobody even heard them go
+0:41	[gap]
+0:42.6	You look up and you're still waiting
+0:45.2	On what
+0:45.9	You don't even know
+0:49	[gap]
+0:52.6	Nobody's gonna call your name
+0:56.8	Nobody's gonna tell you when
+1:00.8	Standing at the starting line
+1:04	Waiting on a go from them
+1:07.6	[gap]
+1:09.5	What if it's too late
+1:12.4	[gap]
+1:13.6	What if it isn't
+1:16	[gap]
+1:17.7	What if we're not ready
+1:21.8	What if SOMEDAY
+1:29.5	[gap]
+1:46.7	One of us is starting over
+1:50.4	One of us is falling hard
+1:54.5	One of us is scared to death
+1:57.4	And that's a pretty good place to start
+2:02.4	[gap]
+2:03.2	What if it's too late
+2:06	[gap]
+2:07.4	What if it isn't
+2:09.6	[gap]
+2:11.5	What if we're not ready
+2:14.6	[gap]
+2:15.6	What if SOMEDAY
+2:19.8	WHAT IF SOMEDAY
+2:24	What if
+2:24.7	SOMEDAY
+2:28.5	IS TODAY!
+2:36.3	THIS IS OUR TIME
+2:40.5	THIS IS OUR TIME
+2:44.3	We waited long enough
+2:46.9	We stood in line
+2:51.1	[gap]
+2:52.9	THIS IS OUR TIME
+2:54.9	Not tomorrow
+2:56.8	Not some other life
+3:01.1	THIS IS OUR TIME
+3:08	[gap]
+3:09.5	THIS IS OUR TIME
+3:13.6	THIS IS OUR TIME
+3:17.8	Every one of us who nearly changed our mind
+3:26	THIS IS OUR TIME
+3:28	Sing it till they hear it
+3:30.7	On the other side
+3:34.3	THIS IS OUR TIME
+3:43.6	Someday is today
+3:49.2	[gap]
+3:53.9	This is our time
+3:58	[gap]
+4:00.1	Someday is today
+4:06.1	[gap]
+4:10.6	THIS IS OUR TIME
+4:15.8	[gap]
 4:26.7	[End]

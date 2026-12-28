@@ -3638,6 +3638,15 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-right-here-right-now-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/97bzsn2u31mlpc6i8dhen/NorthStar-Right-Here-Right-Now-Humanized-Master.mp3?rlkey=m9t51rwnnu0eh1jmeyekpdmoy&raw=1",
           "artistId": "northstar"
+        },
+        {
+          "id": "northstar-where-i-belong",
+          "title": "Where I Belong",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-where-i-belong-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/5x5ip97pegzlogh7mn5ub/NorthStar-Where-I-Belong-Humanized-Master.mp3?rlkey=296lcsohwpvys2ynykhukm7x1&raw=1",
+          "artistId": "northstar"
         }
       ]
     },
@@ -8152,6 +8161,15 @@
           "album": "Might as Well Be You",
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-right-here-right-now-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/97bzsn2u31mlpc6i8dhen/NorthStar-Right-Here-Right-Now-Humanized-Master.mp3?rlkey=m9t51rwnnu0eh1jmeyekpdmoy&raw=1",
+          "artistId": "northstar"
+        },
+        {
+          "id": "northstar-where-i-belong",
+          "title": "Where I Belong",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-where-i-belong-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/5x5ip97pegzlogh7mn5ub/NorthStar-Where-I-Belong-Humanized-Master.mp3?rlkey=296lcsohwpvys2ynykhukm7x1&raw=1",
           "artistId": "northstar"
         }
       ]

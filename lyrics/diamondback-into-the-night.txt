@@ -1,46 +1,61 @@
 0:00	[Start]
-0:24.5	I was almost asleep
-0:27.6	I was almost over you
-0:37.2	Then you say my name like that
-0:42.5	What am I supposed to do
-0:51.6	I know better
-0:53.2	I know better, and I'm coming anyway
-0:58.8	You keep calling me
-1:01.4	Pulling me
-1:03.3	Into the night
-1:06.3	I'm falling, I'm following
-1:10.7	Into the night
-1:13.6	Tell me it's wrong
-1:16	I been wrong all my life
-1:20.9	Into the night
-1:37.9	You don't even have to ask
-1:41.4	You just look at me and go
-1:51.1	And I'm already moving
-1:54.6	Before my head can tell me no
-2:05.5	I know better
-2:07.1	I know better, and I'm coming anyway
-2:12.7	You keep calling me
-2:15.2	Pulling me
-2:17.1	Into the night
-2:20.6	I'm falling, I'm following
-2:24.5	Into the night
-2:27.3	Tell me it's wrong
-2:29.8	I been wrong all my life
-2:34.7	Into the night
-2:43.2	Don't say nothing
-2:46.6	Don't slow down
-2:50.3	I don't care where you're taking me
-2:53.7	I'm not asking now
-2:57.9	Calling me
-3:01.5	Pulling me
-3:05.1	Calling me
-3:07	Pulling me
-3:26.7	You keep calling me
-3:29.2	Pulling me
-3:30.9	Into the night
-3:34.5	I'm falling, I'm following
-3:38.3	Into the night
-3:41.2	Tell me it's wrong
-3:43.6	I been wrong all my life
-3:48.6	Into the night
+0:23.8	I was almost asleep
+0:27.3	I was almost over you
+0:31.3	[gap]
+0:36.4	Then you say my name like that
+0:40.1	[gap]
+0:42	What am I supposed to do
+0:46.4	[gap]
+0:51	I know better
+0:53	I know better
+0:54.9	And I'm coming anyway
+0:58.3	You keep calling me
+1:01	Pulling me
+1:03	Into the night
+1:06.3	I'm falling
+1:08.2	I'm following
+1:10.5	Into the night
+1:13.1	Tell me it's wrong
+1:15.3	I been wrong all my life
+1:20.6	Into the night
+1:26.6	[gap]
+1:37.3	You don't even have to ask
+1:41.1	You just look at me
+1:43.1	And go
+1:45.3	[gap]
+1:50.4	And I'm already moving
+1:53.8	Before my head can tell me no
+1:59.8	[gap]
+2:04.9	I know better
+2:06.9	I know better
+2:08.7	And I'm coming anyway
+2:12.2	You keep calling me
+2:14.9	Pulling me
+2:17	Into the night
+2:20.2	I'm falling
+2:22	I'm following
+2:24.3	Into the night
+2:27	Tell me it's wrong
+2:29.2	I been wrong all my life
+2:34.5	Into the night
+2:40.7	[gap]
+2:43	Don't say nothing
+2:46.5	Don't slow down
+2:49.5	I don't care where you're taking me
+2:53.1	I'm not asking now
+2:57.4	Calling me
+3:01.3	Pulling me
+3:05	Calling me
+3:07.2	Calling me
+3:08.8	Pulling me
+3:12.3	[gap]
+3:26	You keep calling me
+3:28.8	Pulling me
+3:29.9	Into the night
+3:34	I'm falling
+3:35.9	I'm following
+3:38.1	Into the night
+3:40.8	Tell me it's wrong
+3:43.3	I been wrong all my life
+3:48	[gap]
 4:06.9	[End]
