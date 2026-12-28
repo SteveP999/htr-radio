@@ -3623,7 +3623,7 @@
         },
         {
           "id": "northstar-somebody-s-gonna-make-it",
-          "title": "Somebody's Gonna MAke It",
+          "title": "Somebody's Gonna Make It",
           "artist": "Northstar",
           "album": "Might as Well Be You",
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-somebody-s-gonna-make-it-cover.png",
@@ -3647,6 +3647,24 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-where-i-belong-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/5x5ip97pegzlogh7mn5ub/NorthStar-Where-I-Belong-Humanized-Master.mp3?rlkey=296lcsohwpvys2ynykhukm7x1&raw=1",
           "artistId": "northstar"
+        },
+        {
+          "id": "diamondback-more-than-i-meant-to",
+          "title": "More Than I Meant To",
+          "artist": "Diamondback",
+          "album": "Diamondback",
+          "cover": "https://raw.githubusercontent.com/SteveP999/diamondback/main/images/covers/diamondback-more-than-i-meant-to-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/ywea84qjqeni4epn6wes2/Diamondback-More-Than-I-Meant-To-Intimate-Blues-Rock-Humanized-Master.mp3?rlkey=nhmd0e55bwj0e6qzun6dglbi0&raw=1",
+          "artistId": "diamondback"
+        },
+        {
+          "id": "quincy-cade-ask-me-to-stay",
+          "title": "Ask Me To Stay",
+          "artist": "Quincy Cade",
+          "album": "After All This Time",
+          "cover": "https://raw.githubusercontent.com/SteveP999/quincy-cade/main/images/covers/quincy-cade-ask-me-to-stay-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/qo5esnm6cbf5o488ekd5w/Quincy-Cade-Ask-Me-To-Stay-Humanized-Master.mp3?rlkey=lngiim28cek0p7my75ucve0dx&raw=1",
+          "artistId": "quincy-cade"
         }
       ]
     },
@@ -8138,7 +8156,7 @@
         },
         {
           "id": "northstar-somebody-s-gonna-make-it",
-          "title": "Somebody's Gonna MAke It",
+          "title": "Somebody's Gonna Make It",
           "artist": "Northstar",
           "album": "Might as Well Be You",
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-somebody-s-gonna-make-it-cover.png",
@@ -8171,6 +8189,15 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-where-i-belong-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/5x5ip97pegzlogh7mn5ub/NorthStar-Where-I-Belong-Humanized-Master.mp3?rlkey=296lcsohwpvys2ynykhukm7x1&raw=1",
           "artistId": "northstar"
+        },
+        {
+          "id": "diamondback-more-than-i-meant-to",
+          "title": "More Than I Meant To",
+          "artist": "Diamondback",
+          "album": "Diamondback",
+          "cover": "https://raw.githubusercontent.com/SteveP999/diamondback/main/images/covers/diamondback-more-than-i-meant-to-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/ywea84qjqeni4epn6wes2/Diamondback-More-Than-I-Meant-To-Intimate-Blues-Rock-Humanized-Master.mp3?rlkey=nhmd0e55bwj0e6qzun6dglbi0&raw=1",
+          "artistId": "diamondback"
         }
       ]
     },
