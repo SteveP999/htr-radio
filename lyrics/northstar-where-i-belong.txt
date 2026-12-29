@@ -40,7 +40,7 @@
 2:42.4	I hadn't done
 2:45.3	[gap]
 2:47.1	Till I stopped to count the things
-2:49.3	That were already mine
+2:50.7	That were already mine
 2:56.8	I don't have to prove a thing tonight
 3:02.6	For the first time
 3:04.7	I've got nothing left to find
@@ -53,6 +53,4 @@
 3:37	I'm right here
 3:39.1	Where I belong
 3:46	[gap]
-3:46.9	Where I belong
-3:50.8	[gap]
 3:58.2	[End]

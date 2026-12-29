@@ -62,7 +62,5 @@
 3:53.9	This is our time
 3:58	[gap]
 4:00.1	Someday is today
-4:06.1	[gap]
-4:10.6	THIS IS OUR TIME
-4:15.8	[gap]
+4:09	[gap]
 4:26.7	[End]
