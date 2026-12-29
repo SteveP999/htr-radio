@@ -3617,7 +3617,7 @@
           "title": "This is Our Time",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-this-is-our-time-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/sunrise-through-open-iron-doors.png",
           "audio": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
           "artistId": "northstar"
         },
@@ -3626,7 +3626,7 @@
           "title": "Somebody's Gonna Make It",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/gold-star-through-red-edged-metal-tears.png",
           "audio": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
           "artistId": "northstar"
         },
@@ -3635,7 +3635,7 @@
           "title": "Right Here, Right Now",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-right-here-right-now-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/red-dial,-right-here,-right-now.png",
           "audio": "https://www.dropbox.com/scl/fi/97bzsn2u31mlpc6i8dhen/NorthStar-Right-Here-Right-Now-Humanized-Master.mp3?rlkey=m9t51rwnnu0eh1jmeyekpdmoy&raw=1",
           "artistId": "northstar"
         },
@@ -3644,7 +3644,7 @@
           "title": "Where I Belong",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-where-i-belong-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/dusky-rose-mountains-and-star-reflection.png",
           "audio": "https://www.dropbox.com/scl/fi/5x5ip97pegzlogh7mn5ub/NorthStar-Where-I-Belong-Humanized-Master.mp3?rlkey=296lcsohwpvys2ynykhukm7x1&raw=1",
           "artistId": "northstar"
         },
@@ -3674,6 +3674,24 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-keep-looking-up-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/vtqepbm23anc50p344jxf/Keep-Looking-Up-by-September-Skies-mastered.mp3?rlkey=5bhex9ijvhp65mcbm7fajuao3&st=s83etha8&raw=1",
           "artistId": "september-skies"
+        },
+        {
+          "id": "northstar-long-shot",
+          "title": "Long Shot",
+          "artist": "Northstar",
+          "album": "Might as Well Be You",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/gold-arc-to-a-distant-star.png",
+          "audio": "https://www.dropbox.com/scl/fi/llq52mzt624hxytll7elw/northstar-long-shots-MP3-mastered.mp3?rlkey=s6juud9e3p6vkunv7otyfywn2&st=pe89si6b&raw=1",
+          "artistId": "northstar"
+        },
+        {
+          "id": "diamondback-fool-me-twice",
+          "title": "Fool Me Twice",
+          "artist": "Diamondback",
+          "album": "Diamondback",
+          "cover": "https://raw.githubusercontent.com/SteveP999/diamondback/main/images/covers/diamondback-fool-me-twice-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/1hqm67e9t22wbz7jvhkzg/Diamondback-Fool-Me-Twice-Humanized-Master.mp3?rlkey=6qgap6kg1m9cdgprbaefp4dvu&raw=1",
+          "artistId": "diamondback"
         }
       ]
     },
@@ -4933,7 +4951,7 @@
           "title": "This is Our Time",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-this-is-our-time-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/sunrise-through-open-iron-doors.png",
           "audio": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
           "artistId": "northstar"
         },
@@ -8186,7 +8204,7 @@
           "title": "Somebody's Gonna Make It",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/gold-star-through-red-edged-metal-tears.png",
           "audio": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
           "artistId": "northstar"
         },
@@ -8195,7 +8213,7 @@
           "title": "This is Our Time",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-this-is-our-time-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/sunrise-through-open-iron-doors.png",
           "audio": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
           "artistId": "northstar"
         },
@@ -8204,7 +8222,7 @@
           "title": "Right Here, Right Now",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-right-here-right-now-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/red-dial,-right-here,-right-now.png",
           "audio": "https://www.dropbox.com/scl/fi/97bzsn2u31mlpc6i8dhen/NorthStar-Right-Here-Right-Now-Humanized-Master.mp3?rlkey=m9t51rwnnu0eh1jmeyekpdmoy&raw=1",
           "artistId": "northstar"
         },
@@ -8213,7 +8231,7 @@
           "title": "Where I Belong",
           "artist": "Northstar",
           "album": "Might as Well Be You",
-          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/northstar-where-i-belong-cover.png",
+          "cover": "https://raw.githubusercontent.com/SteveP999/northstar/main/images/covers/dusky-rose-mountains-and-star-reflection.png",
           "audio": "https://www.dropbox.com/scl/fi/5x5ip97pegzlogh7mn5ub/NorthStar-Where-I-Belong-Humanized-Master.mp3?rlkey=296lcsohwpvys2ynykhukm7x1&raw=1",
           "artistId": "northstar"
         },
