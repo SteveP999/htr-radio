@@ -1,64 +1,56 @@
 0:00	[Start]
-0:07.3	There's a photo from last weekend
-0:13.5	And the light wasn't quite right
-0:19.6	Could've picked a better picture
-0:22.1	But I couldn't pick a better night
-0:26	Saw a dress I really wanted
-0:29.2	In a color I don't wear
-0:32.4	Bought it just because I loved it
-0:34.7	Couldn't wait to go somewhere
-0:38.2	What's the occasion?
-0:41.3	Why's there gotta be one?
-0:44.8	More of dancing like I mean it
-0:48	More of laughing till I cry
-0:51.1	More of doing things on Tuesday
-0:53.2	That I'd save for Friday night
-0:57.4	I like who I'm turning into
-1:00.5	And I'm adding to the list
-1:03.2	If this is what the rest looks like
-1:06.4	Give me more of this
-1:09.5	More of this, more of this
-1:12.3	Oh, I could get used to this
-1:15.3	More of this, more of this
-1:18.9	Give me more of this
-1:22.4	Made a playlist for the kitchen
-1:24.7	Got the words to half of them wrong
-1:28.8	Didn't stop when someone walked in
-1:30.9	They just came and sang along
-1:35	Called a friend I hadn't seen much
-1:37.3	And we made a dinner date
-1:40.4	Now it's on the books each Thursday
-1:43.3	And neither one of us can wait
-1:47.2	What's the occasion?
-1:50.3	Why's there gotta be one?
-1:53.9	More of dancing like I mean it
-1:57	More of laughing till I cry
-2:00.1	More of doing things on Tuesday
-2:02.2	That I'd save for Friday night
-2:06.3	I like who I'm turning into
-2:09.4	And I'm adding to the list
-2:12.3	If this is what the rest looks like
-2:15.3	Give me more of this
-2:18.2	More of this, more of this
-2:21.2	Oh, I could get used to this
-2:24.3	More of this, more of this
-2:27.9	Give me more of this
-2:31.4	Here's to every girl who ever
-2:34.3	Wished she looked like someone else
-2:37.2	I hope she has a night like this
-2:40.4	And falls in love with herself
-2:43.4	Not some distant, perfect someday
-2:49.5	I'm talking about tonight
-2:56.5	More of dancing like I mean it
-2:59.8	More of laughing till I cry
-3:02.9	More of doing things on Tuesday
-3:04.8	That I'd save for Friday night
-3:09	I like who I'm turning into
-3:12.3	And I'm adding to the list
-3:14.8	If this is what the rest looks like
-3:17.9	Give me more of this
-3:20.9	More of this, more of this
-3:24.1	Oh, I could get used to this
-3:27.1	More of this, more of this
-3:30.7	Give me more of this
+0:06.8	There's a photo from last weekend
+0:09.4	[gap]
+0:13.1	And the light wasn't quite right
+0:16.1	[gap]
+0:19.4	Could've picked a better picture
+0:21.5	But I couldn't pick a better night
+0:25.6	Saw a dress I really wanted
+0:28.9	In a color I don't wear
+0:31.9	Bought it just because I loved it
+0:34.1	Couldn't wait to go somewhere
+0:37.8	What's the occasion?
+0:40.9	Why's there gotta be one?
+0:44.5	More of dancing like I mean it
+0:47.6	More of laughing till I cry
+0:50.8	More of doing things on Tuesday
+0:52.7	That I'd save for Friday night
+0:57.2	I like who I'm turning into
+1:00	And I'm adding to the list
+1:02.7	If this is what the rest looks like
+1:06	Give me more of this
+1:08.8	More of this, more of this
+1:11.8	Oh, I could get used to this
+1:15	More of this, more of this
+1:18.6	Give me more of this
+1:22.1	Made a playlist for the kitchen
+1:24.1	Got the words to half of them wrong
+1:28.4	Didn't stop when someone walked in
+1:30.3	They just came and sang along
+1:34.6	Called a friend I hadn't seen much
+1:36.9	And we made a dinner date
+1:40	Now it's on the books each Thursday
+1:43.1	And neither one of us can wait
+1:46.8	What's the occasion?
+1:49.9	Why's there gotta be one?
+1:52.3	[gap]
+1:53.3	More of dancing like I mean it
+1:56	More of laughing till I cry
+2:00.1	New line
+2:06.6	More of this, more of this
+2:15	Give me more of this
+2:30.7	Here's to every girl who ever
+2:33.9	Wished she looked like someone else
+2:37	I hope she has a night like this
+2:39.8	And falls in love with herself
+2:42.9	Not some distant, perfect someday
+2:49.2	I'm talking about tonight
+2:53.3	[gap]
+2:56.2	More of dancing like I mean it
+2:59.4	More of laughing till I cry
+3:02.5	More of doing things on Tuesday
+3:04.5	That I'd save for Friday night
+3:09.2	[gap]
+3:14.5	I like who I'm turning into
+3:17.8	[gap]
 3:37	[End]

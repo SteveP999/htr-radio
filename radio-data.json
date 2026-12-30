@@ -3692,6 +3692,15 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/diamondback/main/images/covers/diamondback-fool-me-twice-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/1hqm67e9t22wbz7jvhkzg/Diamondback-Fool-Me-Twice-Humanized-Master.mp3?rlkey=6qgap6kg1m9cdgprbaefp4dvu&raw=1",
           "artistId": "diamondback"
+        },
+        {
+          "id": "ivey-wilder-second-skin",
+          "title": "Second Skin",
+          "artist": "Ivey Wilder",
+          "album": "Without Apology",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Ivey-Wilder/main/images/covers/ivey-wilder-second-skin-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/1otgtl4jmkkporvuvaxij/Ivey-Wilder-Second-Skin-Humanized-Master.mp3?rlkey=5sseth6uuhxvgrnq0kssy9q2y&raw=1",
+          "artistId": "ivey-wilder"
         }
       ]
     },
@@ -8130,6 +8139,24 @@
           "cover": "https://raw.githubusercontent.com/SteveP999/september-skies/main/images/covers/september-skies-keep-looking-up-cover.png",
           "audio": "https://www.dropbox.com/scl/fi/vtqepbm23anc50p344jxf/Keep-Looking-Up-by-September-Skies-mastered.mp3?rlkey=5bhex9ijvhp65mcbm7fajuao3&st=s83etha8&raw=1",
           "artistId": "september-skies"
+        },
+        {
+          "id": "ivey-wilder-second-skin",
+          "title": "Second Skin",
+          "artist": "Ivey Wilder",
+          "album": "Without Apology",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Ivey-Wilder/main/images/covers/ivey-wilder-second-skin-cover.png",
+          "audio": "https://www.dropbox.com/scl/fi/1otgtl4jmkkporvuvaxij/Ivey-Wilder-Second-Skin-Humanized-Master.mp3?rlkey=5sseth6uuhxvgrnq0kssy9q2y&raw=1",
+          "artistId": "ivey-wilder"
+        },
+        {
+          "id": "ivey-wilder-clap-on-command",
+          "title": "Clap on Command",
+          "artist": "Ivey Wilder",
+          "album": "Without Apology",
+          "cover": "https://raw.githubusercontent.com/SteveP999/Ivey-Wilder/main/images/covers/ivey-wilder-clap-on-command-cover.png",
+          "audio": "",
+          "artistId": "ivey-wilder"
         }
       ]
     },
